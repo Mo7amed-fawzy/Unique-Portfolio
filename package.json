@@ -4,27 +4,18 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node scripts/dev.mjs",
+    "dev": "next dev --hostname 0.0.0.0 --port 3100",
     "dev:web": "next dev --hostname 0.0.0.0 --port 3100",
-    "dev:api": "tsc -p server/tsconfig.json && node --watch dist/server/main.js",
-    "typecheck": "tsc -p tsconfig.json && tsc -p server/tsconfig.json --noEmit",
-    "build": "npm run typecheck && next build && tsc -p server/tsconfig.json",
-    "start": "node scripts/start.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "npm run typecheck && next build",
+    "start": "next start --hostname 0.0.0.0 --port 3100",
     "start:web": "next start --hostname 0.0.0.0 --port 3100",
-    "start:api": "node dist/server/main.js",
-    "test:api": "node --test tests/api.test.mjs",
-    "enquiries": "node scripts/enquiries.mjs",
-    "review": "npm run test:api && node scripts/review.mjs"
+    "review": "node scripts/review.mjs"
   },
   "dependencies": {
-    "@nestjs/common": "12.6.3",
-    "@nestjs/core": "12.6.3",
-    "@nestjs/platform-express": "12.6.3",
     "next": "16.5.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1",
-    "reflect-metadata": "0.2.2",
-    "rxjs": "7.8.2"
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@types/node": "26.6.11",

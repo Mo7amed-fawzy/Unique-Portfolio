@@ -1,7 +1,7 @@
 import { spawn } from 'node:child_process';
-import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { homedir, tmpdir } from 'node:os';
+import { homedir } from 'node:os';
 import { resolve, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { setTimeout } from 'node:timers/promises';
@@ -18,14 +18,24 @@ if (!existsSync(browserModule))
     'Set PLAYWRIGHT_MODULE to your installed playwright-core/index.mjs path.',
   );
 const { chromium } = await import(pathToFileURL(browserModule).href);
-const appUrl = process.env.REVIEW_URL || 'http://localhost:3100';
+const reviewPort = process.env.REVIEW_PORT || '3117';
+const appUrl = process.env.REVIEW_URL || `http://127.0.0.1:${reviewPort}`;
 const output = resolve('output/preview');
 await mkdir(output, { recursive: true });
-const reviewData = await mkdtemp(join(tmpdir(), 'unique-browser-review-'));
-const server = spawn(process.execPath, ['scripts/start.mjs'], {
-  env: { ...process.env, DATA_DIR: reviewData },
-  stdio: 'inherit',
-});
+const server = process.env.REVIEW_URL
+  ? null
+  : spawn(
+      process.execPath,
+      [
+        resolve('node_modules/next/dist/bin/next'),
+        'start',
+        '--hostname',
+        '127.0.0.1',
+        '--port',
+        reviewPort,
+      ],
+      { stdio: 'inherit' },
+    );
 let browser;
 let page;
 
@@ -55,16 +65,12 @@ async function capture(page, filename) {
 async function waitForServer() {
   for (let i = 0; i < 120; i++) {
     try {
-      const results = await Promise.all([
-        fetch(`${appUrl}/ar`),
-        fetch(`${appUrl}/api/health`),
-      ]);
-      if (results.every((response) => response.ok)) return;
+      if ((await fetch(`${appUrl}/ar`)).ok) return;
     } catch {}
     await setTimeout(250);
   }
   throw new Error(
-    'The website or API did not start. Check that ports 3100 and 3001 are free.',
+    `The website did not start. Check that port ${reviewPort} is free, or set REVIEW_URL to a running website.`,
   );
 }
 
@@ -172,6 +178,8 @@ try {
     await page.locator('.faq-list details').first().getAttribute('open'),
     '',
   );
+  await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+  await page.waitForFunction(() => document.querySelector('.header').getBoundingClientRect().y >= -1);
   await page.getByRole('button', { name: 'Switch to English' }).click();
   await page.waitForURL('**/en');
   assert.equal(await page.locator('html').getAttribute('dir'), 'ltr');
@@ -189,31 +197,50 @@ try {
   assert.equal(await page.locator('#mobile-nav').count(), 0);
   await page.goto(`${appUrl}/en`, { waitUntil: 'networkidle' });
   await capture(page, 'mobile-en.png');
-  await page
-    .locator('.form-services')
-    .getByRole('button', { name: 'Motion graphics', exact: true })
-    .click();
-  const form = page.locator('.contact-form');
-  await form.locator('[name=name]').fill('UNIQUE Browser QA');
-  await form.locator('[name=email]').fill('browser-test@example.com');
-  await form.locator('[name=company]').fill('Isolated browser check');
-  await form
-    .locator('[name=message]')
-    .fill('Automated local browser verification. This entry can be removed.');
-  await page.route('**/api/enquiries', (route) =>
-    route.fulfill({ status: 503, contentType: 'application/json', body: '{}' }),
-  );
-  await form.getByRole('button', { name: 'Let’s start the story' }).click();
-  await form.getByRole('alert').waitFor();
-  assert.equal(
-    await form.locator('[name=name]').inputValue(),
-    'UNIQUE Browser QA',
-  );
-  await page.unroute('**/api/enquiries');
-  await form.getByRole('button', { name: 'Let’s start the story' }).click();
-  await page.locator('.contact-success').waitFor();
-  assert.match(await page.locator('.reference').innerText(), /UNQ-/);
-  await page.screenshot({ path: join(output, 'contact-success.png') });
+  const apiRequests = [];
+  page.on('request', (request) => {
+    if (new URL(request.url()).pathname.startsWith('/api/')) apiRequests.push(request.url());
+  });
+  for (const language of ['en', 'ar']) {
+    await page.goto(`${appUrl}/${language}`, { waitUntil: 'networkidle' });
+    await page.evaluate(() => {
+      window.whatsappCalls = [];
+      window.open = (...args) => {
+        window.whatsappCalls.push(args);
+        return null;
+      };
+    });
+    const form = page.locator('.contact-form');
+    await form.getByRole('button', { name: language === 'ar' ? 'كمّل على واتساب' : 'Continue on WhatsApp', exact: true }).click();
+    assert.equal(await page.evaluate(() => window.whatsappCalls.length), 0);
+    await form.locator('[name=name]').fill('UNIQUE Browser QA');
+    await form.locator('[name=email]').fill('browser-test@example.com');
+    await form.locator('[name=company]').fill('Brand & Studio + فريق');
+    const message = 'فكرة مشروع & details + design?\nA second line with # and 100%.';
+    await form.locator('[name=message]').fill(message);
+    await form.locator('.form-services').getByRole('button', { name: language === 'ar' ? 'موشن جرافيك' : 'Motion graphics', exact: true }).click();
+    await form.locator('[type=submit]').click();
+    const calls = await page.evaluate(() => window.whatsappCalls);
+    assert.equal(calls.length, 1);
+    const [url, target, features] = calls[0];
+    const whatsapp = new URL(url);
+    assert.equal(whatsapp.origin, 'https://wa.me');
+    assert.equal(whatsapp.pathname, '/201040602075');
+    const text = whatsapp.searchParams.get('text');
+    for (const value of ['UNIQUE Browser QA', 'browser-test@example.com', 'Brand & Studio + فريق', message, language === 'ar' ? 'موشن جرافيك' : 'Motion graphics']) assert.ok(text.includes(value));
+    assert.equal(target, '_blank');
+    assert.equal(features, 'noopener,noreferrer');
+    await form.getByRole('status').waitFor();
+    assert.equal(await form.locator('.whatsapp-ready a').getAttribute('href'), url);
+    assert.equal(await form.locator('[name=message]').inputValue(), message);
+    await form.locator('[name=company]').fill('');
+    assert.equal(await form.locator('.whatsapp-ready').count(), 0);
+    await form.locator('[type=submit]').click();
+    const retry = new URL(await form.locator('.whatsapp-ready a').getAttribute('href'));
+    assert.ok(!retry.searchParams.get('text').includes('Brand & Studio'));
+    await page.screenshot({ path: join(output, `contact-whatsapp-${language}.png`), fullPage: true, animations: 'disabled' });
+  }
+  assert.deepEqual(apiRequests, []);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto(`${appUrl}/ar`, { waitUntil: 'networkidle' });
   assert.equal(
@@ -235,7 +262,7 @@ try {
   await capture(page, 'mobile-reduced-motion.png');
   assert.deepEqual(errors, [], 'No browser errors');
   console.log(
-    '\nBrowser review passed: camera motion, pointer parallax, pause/resume, reduced motion, 35 unique project links, search, Arabic, English, responsive layout, gallery filters, dialog, FAQ, navigation, and form recovery.',
+    '\nBrowser review passed: camera motion, pointer parallax, pause/resume, reduced motion, 35 unique project links, search, Arabic, English, responsive layout, gallery filters, dialog, FAQ, navigation, WhatsApp validation, recipient, encoded message, retry link, retained input, no API requests.',
   );
   console.log(`Screenshots: ${output}`);
   await writeFile(
@@ -269,7 +296,8 @@ try {
   throw error;
 } finally {
   await browser?.close();
-  server.kill('SIGTERM');
-  await new Promise((resolve) => server.once('exit', resolve));
-  await rm(reviewData, { recursive: true, force: true });
+  if (server && server.exitCode === null) {
+    server.kill('SIGTERM');
+    await new Promise((resolve) => server.once('exit', resolve));
+  }
 }

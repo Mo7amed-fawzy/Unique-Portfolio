@@ -1781,6 +1781,20 @@ h2 > span {
   color: var(--muted);
   margin-top: 13px;
 }
+.whatsapp-ready {
+  margin-top: 18px;
+  padding: 14px;
+  border: 1px solid var(--selected-border);
+  border-radius: 8px;
+  background: var(--surface-hover);
+  color: var(--text);
+  font-size: 12px;
+}
+.whatsapp-ready .text-link {
+  min-height: 44px;
+  margin-top: 4px;
+  color: var(--selected-text);
+}
 .form-error {
   margin-top: 14px;
   font-size: 11px;

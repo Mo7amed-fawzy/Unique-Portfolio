@@ -91,18 +91,12 @@ export const copy = {
     service: 'كيف نقدر نساعدك؟',
     message: 'احكِ لنا عن فكرتك',
     messagePlaceholder: 'عن مشروعك، طموحك، وما الذي تتخيّله…',
-    submit: 'نبدأ الحكاية',
-    submitting: 'جارٍ إرسال فكرتك…',
+    submit: 'كمّل على واتساب',
     consent:
-      'بإرسال النموذج، توافق على حفظ بياناتك للتواصل معك بخصوص مشروعك فقط.',
-    successTitle: 'فكرتك وصلت.',
-    successBody: 'تم حفظ طلبك بنجاح. ننتظر أن نصنع معك شيئًا استثنائيًا.',
-    reference: 'رقم طلبك',
-    sendAnother: 'إرسال فكرة أخرى',
-    formError:
-      'لم نتمكّن من تأكيد استلام طلبك. احتفظنا بالنص هنا؛ حاول مرة أخرى.',
-    unavailable:
-      'خدمة التواصل غير متاحة حاليًا. فكرتك ما زالت محفوظة في النموذج؛ جرّب بعد قليل.',
+      'هنفتح واتساب برسالة جاهزة ببياناتك. اضغط «إرسال» هناك عشان توصلنا فكرتك.',
+    whatsappIntro: 'مرحبًا يونيك، حابب أبدأ معاكم مشروع.',
+    whatsappReady: 'رسالتك جاهزة. كمّل الإرسال من واتساب، ولو ما فتحش استخدم الرابط التالي.',
+    openWhatsApp: 'افتح واتساب',
     footer: 'نخلق الاختلاف. ونصنع الأثر.',
     rights: 'جميع الحقوق محفوظة.',
     backTop: 'العودة للأعلى',
@@ -206,19 +200,12 @@ export const copy = {
     service: 'What can we create for you?',
     message: 'Tell us about your idea',
     messagePlaceholder: 'Your project, your ambition, and what you imagine…',
-    submit: 'Let’s start the story',
-    submitting: 'Sending your idea…',
+    submit: 'Continue on WhatsApp',
     consent:
-      'By submitting, you agree to have your details stored solely to discuss your project.',
-    successTitle: 'Your idea is here.',
-    successBody:
-      'Your enquiry has been saved successfully. We look forward to making something extraordinary with you.',
-    reference: 'Your reference',
-    sendAnother: 'Send another idea',
-    formError:
-      'We couldn’t confirm your submission. Your text is still here; please try again.',
-    unavailable:
-      'Our contact service is temporarily unavailable. Your idea is still in the form; please try again shortly.',
+      'WhatsApp opens with your details in a prepared message. Press Send there to share your idea with us.',
+    whatsappIntro: 'Hi UNIQUE, I’d like to start a project with you.',
+    whatsappReady: 'Your message is ready. Finish sending it in WhatsApp. If it didn’t open, use the link below.',
+    openWhatsApp: 'Open WhatsApp',
     footer: 'Creating difference. Leaving a mark.',
     rights: 'All rights reserved.',
     backTop: 'Back to top',
