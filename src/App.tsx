@@ -152,6 +152,7 @@ export function App({ language }: { language: Language }) {
         </section>
         <section
           className="faq-section section-space"
+          id="faq"
           aria-labelledby="faq-heading"
         >
           <div className="container faq-grid">

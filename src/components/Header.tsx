@@ -4,6 +4,7 @@ import type { Language } from '../types';
 import { Brand } from './Brand';
 import { Icon } from './Icon';
 import { ThemeToggle } from './ThemeToggle';
+import { SectionNavigation } from './SectionNavigation';
 
 interface HeaderProps {
   language: Language;
@@ -22,18 +23,36 @@ export function Header({
 }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
+  const [activeSection, setActiveSection] = useState('home');
   const headerRef = useRef<HTMLElement>(null);
   const t = copy[language];
-  const ids = ['home', 'about', 'services', 'work'];
 
   useEffect(() => {
     let previousY = window.scrollY;
     let direction = 0;
     let distance = 0;
     let frame = 0;
+    const main = document.getElementById('main');
+    const sections = Array.from(
+      main?.querySelectorAll<HTMLElement>('section[id]') ?? [],
+    );
+
+    function updateActiveSection() {
+      const offset = Math.min(
+        window.innerHeight * 0.3,
+        (headerRef.current?.offsetHeight ?? 96) + 80,
+      );
+      let currentSection = 'home';
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top > offset) break;
+        currentSection = section.id;
+      }
+      setActiveSection(currentSection === 'brand-lab' ? 'work' : currentSection);
+    }
 
     function update() {
       frame = 0;
+      updateActiveSection();
       const currentY = Math.max(
         0,
         Math.min(
@@ -61,11 +80,17 @@ export function Header({
     }
 
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    const observer = new ResizeObserver(onScroll);
+    if (main) observer.observe(main);
+    updateActiveSection();
     return () => {
       window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      observer.disconnect();
       window.cancelAnimationFrame(frame);
     };
-  }, [menuOpen]);
+  }, [menuOpen, language]);
 
   return (
     <header
@@ -87,22 +112,11 @@ export function Header({
         <a className="brand-link" href="#home" aria-label="UNIQUE">
           <Brand />
         </a>
-        <nav
-          className="desktop-nav"
-          aria-label={
-            language === 'ar' ? 'القائمة الرئيسية' : 'Main navigation'
-          }
-        >
-          {t.nav.map((label, index) => (
-            <a
-              key={ids[index]}
-              href={`#${ids[index]}`}
-              className={index === 0 ? 'home-link' : ''}
-            >
-              {label}
-            </a>
-          ))}
-        </nav>
+        <SectionNavigation
+          language={language}
+          activeSection={activeSection}
+          variant="desktop"
+        />
         <div className="header-actions">
           <ThemeToggle language={language} />
           <button
@@ -142,7 +156,11 @@ export function Header({
             <span aria-hidden="true">◎</span>
             {language === 'ar' ? 'EN' : 'عربي'}
           </button>
-          <a className="button button-purple header-cta" href="#contact">
+          <a
+            className="button button-purple header-cta"
+            href="#contact"
+            aria-current={activeSection === 'contact' ? 'location' : undefined}
+          >
             {t.start}
             <Icon />
           </a>
@@ -158,26 +176,12 @@ export function Header({
         </div>
       </div>
       {menuOpen && (
-        <nav
-          className="mobile-nav"
-          id="mobile-nav"
-          aria-label={language === 'ar' ? 'قائمة الهاتف' : 'Mobile navigation'}
-        >
-          {t.nav.map((label, index) => (
-            <a
-              href={`#${ids[index]}`}
-              key={ids[index]}
-              onClick={() => setMenuOpen(false)}
-            >
-              {label}
-              <Icon />
-            </a>
-          ))}
-          <a href="#contact" onClick={() => setMenuOpen(false)}>
-            {t.start}
-            <Icon />
-          </a>
-        </nav>
+        <SectionNavigation
+          language={language}
+          activeSection={activeSection}
+          variant="mobile"
+          onNavigate={() => setMenuOpen(false)}
+        />
       )}
     </header>
   );

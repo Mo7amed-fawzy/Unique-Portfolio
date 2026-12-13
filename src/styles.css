@@ -292,6 +292,7 @@ html[data-theme='dark'] .header .brand {
   flex-shrink: 0;
 }
 .desktop-nav {
+  position: relative;
   display: flex;
   direction: rtl;
   align-items: center;
@@ -308,15 +309,24 @@ html[data-theme='dark'] .header .brand {
 .desktop-nav a:hover {
   color: var(--purple);
 }
-.desktop-nav a.home-link::after {
-  content: '';
+.nav-indicator {
   position: absolute;
-  bottom: 0;
-  left: calc(50% - 2px);
+  top: 0;
+  left: 0;
   width: 4px;
   height: 4px;
   border-radius: 50%;
   background: var(--purple);
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(var(--indicator-x, 0px), var(--indicator-y, 0px), 0);
+  transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1), opacity 150ms;
+}
+.nav-indicator[data-visible='true'] {
+  opacity: 1;
+}
+.header[data-motion-paused='true'] .nav-indicator {
+  transition: none;
 }
 .header-actions {
   display: flex;
@@ -375,6 +385,10 @@ html[data-theme='dark'] .header .brand {
   align-items: center;
   padding: 14px 0;
   border-bottom: 1px solid var(--line);
+}
+.mobile-nav a[aria-current='location'] > span {
+  color: var(--purple);
+  font-weight: 700;
 }
 .hero {
   position: relative;

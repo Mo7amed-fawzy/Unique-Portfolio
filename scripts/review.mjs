@@ -241,6 +241,50 @@ try {
     await page.screenshot({ path: join(output, `contact-whatsapp-${language}.png`), fullPage: true, animations: 'disabled' });
   }
   assert.deepEqual(apiRequests, []);
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.evaluate(() => {
+    window.navigationIndicator = document.querySelector('.desktop-nav .nav-indicator');
+  });
+  const sectionIds = ['home', 'about', 'services', 'work', 'brand-lab', 'process', 'faq', 'contact'];
+  for (const id of [...sectionIds, ...sectionIds.toReversed()]) {
+    await page.evaluate((sectionId) => {
+      document.getElementById(sectionId).scrollIntoView({ behavior: 'instant' });
+    }, id);
+    const activeId = id === 'brand-lab' ? 'work' : id;
+    const expected = ['home', 'about', 'services', 'work'].includes(activeId)
+      ? `#${activeId}`
+      : null;
+    await page.waitForFunction((href) => {
+      const active = document.querySelector('.desktop-nav [aria-current="location"]');
+      return (active?.getAttribute('href') ?? null) === href;
+    }, expected);
+    assert.equal(await page.locator('.desktop-nav [aria-current="location"]').count(), expected ? 1 : 0);
+    if (expected) {
+      assert.equal(await page.locator('.desktop-nav .nav-indicator').getAttribute('data-visible'), 'true');
+      if (id === 'about') {
+        assert.ok(await page.locator('.desktop-nav .nav-indicator').evaluate((element) => element.getAnimations().some((animation) => animation.transitionProperty === 'transform')));
+        assert.equal(await page.locator('.desktop-nav .nav-indicator').evaluate((element) => getComputedStyle(element).opacity), '1');
+      }
+      await page.waitForFunction(() => {
+        const indicator = document.querySelector('.desktop-nav .nav-indicator').getBoundingClientRect();
+        const label = document.querySelector('.desktop-nav [aria-current="location"] > span').getBoundingClientRect();
+        return Math.abs(indicator.left + indicator.width / 2 - label.left - label.width / 2) < 1;
+      });
+    }
+    assert.ok(await page.evaluate(() => window.navigationIndicator === document.querySelector('.desktop-nav .nav-indicator')));
+  }
+  await page.goto(`${appUrl}/en#services`, { waitUntil: 'networkidle' });
+  await page.waitForFunction(() => document.querySelector('.desktop-nav [aria-current="location"]')?.getAttribute('href') === '#services');
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.getByRole('button', { name: 'Open menu', exact: true }).click();
+  for (const id of ['about', 'work', 'services', 'contact']) {
+    await page.evaluate((sectionId) => document.getElementById(sectionId).scrollIntoView({ behavior: 'instant' }), id);
+    await page.waitForFunction((href) => document.querySelector('.mobile-nav [aria-current="location"]')?.getAttribute('href') === href, `#${id}`);
+    assert.equal(await page.locator('.mobile-nav [aria-current="location"]').count(), 1);
+  }
+  await page.locator('.mobile-nav [href="#work"]').click();
+  await page.waitForFunction(() => document.querySelector('.desktop-nav [aria-current="location"]')?.getAttribute('href') === '#work');
+  assert.equal(await page.locator('#mobile-nav').count(), 0);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto(`${appUrl}/ar`, { waitUntil: 'networkidle' });
   assert.equal(
@@ -262,7 +306,7 @@ try {
   await capture(page, 'mobile-reduced-motion.png');
   assert.deepEqual(errors, [], 'No browser errors');
   console.log(
-    '\nBrowser review passed: camera motion, pointer parallax, pause/resume, reduced motion, 35 unique project links, search, Arabic, English, responsive layout, gallery filters, dialog, FAQ, navigation, WhatsApp validation, recipient, encoded message, retry link, retained input, no API requests.',
+    '\nBrowser review passed: camera motion, pointer parallax, pause/resume, reduced motion, 35 unique project links, search, Arabic, English, responsive layout, gallery filters, dialog, FAQ, navigation, WhatsApp validation, recipient, encoded message, retry link, retained input, no API requests, a persistent animated section indicator, desktop/mobile active states, bidirectional scroll, direct section links, and menu navigation.',
   );
   console.log(`Screenshots: ${output}`);
   await writeFile(
