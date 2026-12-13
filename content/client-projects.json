@@ -1,0 +1,352 @@
+[
+  {
+    "id": "client-01",
+    "name": {
+      "ar": "ميتا ديجيتال",
+      "en": "Meta Digital"
+    },
+    "url": "https://metadigital369.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-02",
+    "name": {
+      "ar": "هوم إلكترون",
+      "en": "Home Electron"
+    },
+    "url": "https://home-electron.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-03",
+    "name": {
+      "ar": "هورايزون",
+      "en": "Horizon"
+    },
+    "url": "https://horizonmfj.com/?no_cache=1",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-04",
+    "name": {
+      "ar": "لمسة الحر",
+      "en": "Al Hur"
+    },
+    "url": "https://alhur.sa/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-05",
+    "name": {
+      "ar": "بريث الطبي — SEO",
+      "en": "Breath Medical — SEO"
+    },
+    "url": "https://nabdiapp.com/ar",
+    "kind": "seo",
+    "archived": false
+  },
+  {
+    "id": "client-06",
+    "name": {
+      "ar": "بيست ستور",
+      "en": "Best Store"
+    },
+    "url": "https://salla.sa/bststore",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-07",
+    "name": {
+      "ar": "متجر الكتب",
+      "en": "Book Store"
+    },
+    "url": "https://salla.sa/hgazye-2024",
+    "kind": "store",
+    "archived": true
+  },
+  {
+    "id": "client-08",
+    "name": {
+      "ar": "واو",
+      "en": "WOW"
+    },
+    "url": "https://salla.sa/wowstor",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-09",
+    "name": {
+      "ar": "مكسرات قصة",
+      "en": "Qissa Nuts"
+    },
+    "url": "https://qissanuts.com/ar",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-10",
+    "name": {
+      "ar": "Hiabaa",
+      "en": "Hiabaa"
+    },
+    "url": "https://hiabaa.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-11",
+    "name": {
+      "ar": "بصمة ديجيتال",
+      "en": "Basma Digital"
+    },
+    "url": "https://basma-digital.com/",
+    "kind": "website",
+    "archived": false
+  },
+  {
+    "id": "client-12",
+    "name": {
+      "ar": "برمودا",
+      "en": "Burmuda"
+    },
+    "url": "https://burmuda1.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-13",
+    "name": {
+      "ar": "مستر سبيد",
+      "en": "Mr. Speed"
+    },
+    "url": "https://salla.sa/mrspeed",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-14",
+    "name": {
+      "ar": "Lunxstore",
+      "en": "Lunxstore"
+    },
+    "url": "https://lunxstore.com",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-15",
+    "name": {
+      "ar": "ويجو ديجيتال",
+      "en": "Wejo Digital"
+    },
+    "url": "https://wejodigital.com/en",
+    "kind": "website",
+    "archived": false
+  },
+  {
+    "id": "client-16",
+    "name": {
+      "ar": "سليم لاين",
+      "en": "Slim Line"
+    },
+    "url": "https://salla.sa/slim-line-",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-17",
+    "name": {
+      "ar": "Adblwadblue",
+      "en": "Adblwadblue"
+    },
+    "url": "https://adblwadblue.zid.store/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-18",
+    "name": {
+      "ar": "SaudiUC",
+      "en": "SaudiUC"
+    },
+    "url": "https://saudiuc.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-19",
+    "name": {
+      "ar": "Fellx",
+      "en": "Fellx"
+    },
+    "url": "https://fellx.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-20",
+    "name": {
+      "ar": "Fox Mix",
+      "en": "Fox Mix"
+    },
+    "url": "https://fox-mix.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-21",
+    "name": {
+      "ar": "Claard",
+      "en": "Claard"
+    },
+    "url": "https://claard.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-22",
+    "name": {
+      "ar": "Staalkr",
+      "en": "Staalkr"
+    },
+    "url": "https://staalkr.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-23",
+    "name": {
+      "ar": "Stotre5",
+      "en": "Stotre5"
+    },
+    "url": "http://stotre5.com",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-24",
+    "name": {
+      "ar": "Tech Store 7",
+      "en": "Tech Store 7"
+    },
+    "url": "https://techstore7.com/ar",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-25",
+    "name": {
+      "ar": "Arbhaj Adahi",
+      "en": "Arbhaj Adahi"
+    },
+    "url": "https://arbhaj-adahi.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-26",
+    "name": {
+      "ar": "أكاديمية أرتيكا",
+      "en": "Artica Academy"
+    },
+    "url": "https://artica-academy.com/",
+    "kind": "website",
+    "archived": false
+  },
+  {
+    "id": "client-27",
+    "name": {
+      "ar": "Bluee Store",
+      "en": "Bluee Store"
+    },
+    "url": "https://bluee-store.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-28",
+    "name": {
+      "ar": "برو ماكس برو ماكس",
+      "en": "BRW Maks Pro Max"
+    },
+    "url": "https://salla.sa/brw-maks-pro-max",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-29",
+    "name": {
+      "ar": "Xmax Store",
+      "en": "Xmax Store"
+    },
+    "url": "https://xmax-store.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-30",
+    "name": {
+      "ar": "Gold TVs",
+      "en": "Gold TVs"
+    },
+    "url": "https://gold-tvs.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-31",
+    "name": {
+      "ar": "رسيم عباية",
+      "en": "Raseem Abaya"
+    },
+    "url": "https://raseemabaya.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-32",
+    "name": {
+      "ar": "توس عباية",
+      "en": "Tous Abaya"
+    },
+    "url": "https://salla.sa/tous_abaya",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-33",
+    "name": {
+      "ar": "نانو دريس",
+      "en": "Nanoo Dress"
+    },
+    "url": "https://nanoodress.com/",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-34",
+    "name": {
+      "ar": "Luxe 7 Ladies",
+      "en": "Luxe 7 Ladies"
+    },
+    "url": "https://Luxe7ladies.com",
+    "kind": "store",
+    "archived": false
+  },
+  {
+    "id": "client-35",
+    "name": {
+      "ar": "Solightt",
+      "en": "Solightt"
+    },
+    "url": "https://solightt.com/",
+    "kind": "store",
+    "archived": false
+  }
+]
