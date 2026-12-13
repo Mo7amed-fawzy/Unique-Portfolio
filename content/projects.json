@@ -1,0 +1,101 @@
+[
+  {
+    "id": "unique-identity",
+    "category": "branding",
+    "title": { "ar": "هوية تُشبهنا.", "en": "Unmistakably UNIQUE." },
+    "description": {
+      "ar": "من الشعار إلى أصغر تفصيلة مطبوعة. استكشاف لهوية يونيك البصرية، حيث يلتقي البنفسجي بالسماوي في لغة بصرية تعبّر عن الشغف والدقة وكسر المألوف.",
+      "en": "From the logo to the smallest printed detail. An exploration of the UNIQUE identity, where purple meets cyan in a visual language of passion, precision, and breaking the mould."
+    },
+    "image": "/assets/stationery.webp",
+    "gallery": [
+      "/assets/stationery.webp",
+      "/assets/cards.webp",
+      "/assets/notebook.webp",
+      "/assets/merch.webp"
+    ],
+    "deliverables": {
+      "ar": [
+        "الشعار واللغة البصرية",
+        "المطبوعات وبطاقات الأعمال",
+        "تطبيقات الهوية"
+      ],
+      "en": [
+        "Logo & visual language",
+        "Stationery & business cards",
+        "Brand applications"
+      ]
+    }
+  },
+  {
+    "id": "unique-social",
+    "category": "social",
+    "title": { "ar": "عالمنا. بطابع مختلف.", "en": "A world of our own." },
+    "description": {
+      "ar": "لغة بصرية تمتد عبر المنصات، بأفكار إبداعية وإيقاع لوني متناسق. نماذج من تصاميم السوشيال ميديا لهوية يونيك.",
+      "en": "A visual language across platforms, with creative ideas and a consistent colour rhythm. Social media explorations from the UNIQUE brand guidelines."
+    },
+    "image": "/assets/social-02.webp",
+    "gallery": [
+      "/assets/social-02.webp",
+      "/assets/social-01.webp",
+      "/assets/social-03.webp",
+      "/assets/social-05.webp"
+    ],
+    "deliverables": {
+      "ar": [
+        "اتجاه بصري للمحتوى",
+        "تصاميم سوشيال ميديا",
+        "تناسق الهوية عبر المنصات"
+      ],
+      "en": [
+        "Content art direction",
+        "Social media design",
+        "Cross-platform identity"
+      ]
+    }
+  },
+  {
+    "id": "unique-spaces",
+    "category": "branding",
+    "title": { "ar": "حضور يتجاوز الشاشة.", "en": "Beyond the screen." },
+    "description": {
+      "ar": "كيف تعيش الهوية في العالم الحقيقي؟ موكابات استكشافية تعرض حضور يونيك على المساحات والواجهات والإعلانات الخارجية.",
+      "en": "How does an identity live in the real world? Concept mockups exploring UNIQUE across spaces, storefronts, and outdoor advertising."
+    },
+    "image": "/assets/space.webp",
+    "gallery": [
+      "/assets/space.webp",
+      "/assets/outdoor.webp",
+      "/assets/screen.webp",
+      "/assets/digital.webp"
+    ],
+    "deliverables": {
+      "ar": ["تصميم المساحات", "تطبيقات خارجية", "موكابات الهوية"],
+      "en": ["Spatial design", "Outdoor applications", "Identity mockups"]
+    }
+  },
+  {
+    "id": "unique-motion-direction",
+    "category": "motion",
+    "title": { "ar": "الفكرة في بُعد آخر.", "en": "Another dimension." },
+    "description": {
+      "ar": "استكشاف بصري لاتجاه الموشن في عالم يونيك، من خلال نماذج ثابتة من دليل الهوية. نُظهر هنا الاتجاه الفني؛ هذه النماذج ليست فيديوهات نهائية.",
+      "en": "A visual exploration of the motion direction within the UNIQUE universe, using still concepts from the brand guidelines. These images present the art direction, rather than finished videos."
+    },
+    "image": "/assets/social-04.webp",
+    "gallery": ["/assets/social-04.webp", "/assets/social-03.webp"],
+    "deliverables": {
+      "ar": [
+        "اتجاه فني للموشن",
+        "استكشاف الإضاءة والألوان",
+        "نماذج ثابتة من الهوية"
+      ],
+      "en": [
+        "Motion art direction",
+        "Light & colour explorations",
+        "Identity concept stills"
+      ]
+    }
+  }
+]
