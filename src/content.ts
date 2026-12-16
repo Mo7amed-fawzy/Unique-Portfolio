@@ -1,4 +1,4 @@
-import type { Language, ServiceId } from './types';
+import type { ContactServiceId, Language, ServiceId } from './types';
 
 export const copy = {
   ar: {
@@ -267,4 +267,37 @@ export const categoryLabels: Record<ServiceId, Record<Language, string>> = {
   branding: { ar: 'الهوية البصرية', en: 'Brand identity' },
   social: { ar: 'سوشيال ميديا', en: 'Social media' },
   motion: { ar: 'موشن جرافيك', en: 'Motion graphics' },
+};
+
+export const contactServiceIds = [
+  'branding',
+  'social',
+  'motion',
+  'web-development',
+  'app-development',
+  'systems-development',
+  'accounting',
+  'video-editing',
+  'company-profile',
+  'packaging',
+  'print-design',
+  'commerce-platforms',
+  'content-writing',
+] as const satisfies readonly ContactServiceId[];
+
+export const contactServiceLabels: Record<ContactServiceId, Record<Language, string>> = {
+  ...categoryLabels,
+  'web-development': { ar: 'برمجة المواقع', en: 'Website development' },
+  'app-development': { ar: 'برمجة التطبيقات', en: 'App development' },
+  'systems-development': { ar: 'برمجة السيستم', en: 'System development' },
+  accounting: { ar: 'خدمات المحاسبة', en: 'Accounting services' },
+  'video-editing': { ar: 'المونتاج', en: 'Video editing' },
+  'company-profile': { ar: 'بروفايل الشركات', en: 'Company profiles' },
+  packaging: { ar: 'التعبئة والتغليف', en: 'Packaging design' },
+  'print-design': { ar: 'تصميم المطبوعات', en: 'Print design' },
+  'commerce-platforms': {
+    ar: 'المتاجر والمواقع باستخدام سلة وشوبيفاي وغيرها',
+    en: 'Stores & websites with Salla, Shopify & more',
+  },
+  'content-writing': { ar: 'كتابة المحتوى', en: 'Content writing' },
 };

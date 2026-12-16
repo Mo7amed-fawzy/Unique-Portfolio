@@ -1,20 +1,20 @@
 import { useState } from 'react';
 import type { FormEvent } from 'react';
-import { categoryLabels, copy } from '../content';
-import type { Language, ServiceId } from '../types';
+import { contactServiceIds, contactServiceLabels, copy } from '../content';
+import type { ContactServiceId, Language } from '../types';
 import { Icon } from './Icon';
 
 interface ContactProps {
   language: Language;
-  service: ServiceId;
-  onServiceChange: (service: ServiceId) => void;
+  service: ContactServiceId;
+  onServiceChange: (service: ContactServiceId) => void;
 }
 
 const whatsappNumber = '201040602075';
 
 interface WhatsAppDraft {
   url: string;
-  service: ServiceId;
+  service: ContactServiceId;
 }
 
 export function Contact({ language, service, onServiceChange }: ContactProps) {
@@ -35,7 +35,7 @@ export function Contact({ language, service, onServiceChange }: ContactProps) {
       `${t.name}: ${name}`,
       `${t.email}: ${email}`,
       ...(company ? [`${t.company}: ${company}`] : []),
-      `${t.service}: ${categoryLabels[service][language]}`,
+      `${t.service}: ${contactServiceLabels[service][language]}`,
       '',
       `${t.message}:`,
       message,
@@ -126,7 +126,7 @@ export function Contact({ language, service, onServiceChange }: ContactProps) {
                   role="group"
                   aria-labelledby="service-label"
                 >
-                  {(['branding', 'social', 'motion'] as const).map((id) => (
+                  {contactServiceIds.map((id) => (
                     <button
                       type="button"
                       key={id}
@@ -138,7 +138,7 @@ export function Contact({ language, service, onServiceChange }: ContactProps) {
                       aria-pressed={service === id}
                     >
                       {service === id && <Icon name="check" />}
-                      {categoryLabels[id][language]}
+                      {contactServiceLabels[id][language]}
                     </button>
                   ))}
                 </div>

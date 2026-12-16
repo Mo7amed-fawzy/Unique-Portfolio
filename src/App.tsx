@@ -13,11 +13,11 @@ import { ClientPortfolio } from './components/ClientPortfolio';
 import { MotionExperience } from './motion/MotionExperience';
 import { useReducedMotion } from './motion/useReducedMotion';
 import { copy } from './content';
-import type { Language, ServiceId } from './types';
+import type { ContactServiceId, Language } from './types';
 
 export function App({ language }: { language: Language }) {
   const router = useRouter();
-  const [service, setService] = useState<ServiceId>('branding');
+  const [service, setService] = useState<ContactServiceId>('branding');
   const [motionPaused, setMotionPaused] = useState(false);
   const reducedMotion = useReducedMotion();
   const t = copy[language];

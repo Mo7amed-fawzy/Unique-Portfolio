@@ -1754,6 +1754,8 @@ h2 > span {
 .form-services button {
   display: flex;
   align-items: center;
+  max-width: 100%;
+  text-align: start;
   gap: 5px;
   min-height: 34px;
   padding: 6px 10px;
