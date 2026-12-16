@@ -1,0 +1,92 @@
+.clients-section {
+  background: var(--surface-subtle);
+  border-block: 1px solid var(--line);
+}
+.clients-legacy-anchor {
+  display: block;
+  height: 0;
+  scroll-margin-top: 95px;
+}
+.clients-count {
+  color: var(--muted);
+  font-size: 13px;
+  margin-block: 0 24px;
+}
+.client-logo-list {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 26px 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.client-logo-card {
+  min-width: 0;
+}
+.client-logo-link {
+  display: block;
+  height: 100%;
+  border-radius: 12px;
+}
+.client-logo-visual {
+  aspect-ratio: 1.45;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow: hidden;
+  transition: border-color 180ms;
+}
+.client-logo-visual > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 250ms var(--motion-ease);
+}
+.client-logo-name {
+  display: block;
+  padding: 12px 4px 0;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.client-logo-link:hover .client-logo-visual,
+.client-logo-link:focus-visible .client-logo-visual {
+  border-color: var(--purple);
+}
+.client-logo-link:hover .client-logo-visual > img {
+  transform: scale(1.045);
+}
+@media (max-width: 1100px) {
+  .client-logo-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .client-logo-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px 14px;
+  }
+  .client-logo-visual {
+    padding: 20px;
+  }
+}
+@media (max-width: 480px) {
+  .client-logo-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 14px;
+  }
+  .client-logo-visual {
+    aspect-ratio: 1.5;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .client-logo-visual,
+  .client-logo-visual > img {
+    transition: none;
+  }
+}

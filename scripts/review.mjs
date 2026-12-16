@@ -163,24 +163,13 @@ try {
     () => document.querySelectorAll('.client-project').length === 36,
   );
   await page.getByRole('button', { name: 'عرض مشاريع أقل' }).click();
-  assert.equal(await page.locator('.work-card').count(), 8);
-  await page.getByRole('button', { name: 'اكتشف كل الشعارات' }).click();
-  assert.equal(await page.locator('.work-card').count(), 28);
-  await page
-    .locator('.work-filters')
-    .getByRole('button', { name: 'عيادات وصيدليات', exact: true })
-    .click();
-  assert.equal(await page.locator('.work-card').count(), brands.filter((project) => project.sector === 'healthcare').length);
-  await page.locator('.work-card-button').first().click();
+  assert.equal(await page.locator('.client-logo-link').count(), 41);
+  await page.locator('.client-logo-link').first().click();
   await page.waitForURL('**/ar/projects/dnola');
   assert.match(await page.locator('h1').innerText(), /دنولا/);
   assert.equal(await page.locator('.profile-figure').count(), 4);
   await page.locator('.profile-header').getByRole('link', { name: 'العودة للأعمال' }).click();
-  await page.waitForURL('**/ar#brand-lab');
-  await page
-    .locator('.work-filters')
-    .getByRole('button', { name: 'الكل', exact: true })
-    .click();
+  await page.waitForURL('**/ar#clients');
   await page.locator('.faq-list summary').first().click();
   assert.equal(
     await page.locator('.faq-list details').first().getAttribute('open'),
@@ -253,12 +242,12 @@ try {
   await page.evaluate(() => {
     window.navigationIndicator = document.querySelector('.desktop-nav .nav-indicator');
   });
-  const sectionIds = ['home', 'about', 'services', 'work', 'brand-lab', 'process', 'faq', 'contact'];
+  const sectionIds = ['home', 'about', 'services', 'work', 'clients', 'process', 'faq', 'contact'];
   for (const id of [...sectionIds, ...sectionIds.toReversed()]) {
     await page.evaluate((sectionId) => {
       document.getElementById(sectionId).scrollIntoView({ behavior: 'instant' });
     }, id);
-    const activeId = id === 'brand-lab' ? 'work' : id;
+    const activeId = id === 'clients' ? 'work' : id;
     const expected = ['home', 'about', 'services', 'work'].includes(activeId)
       ? `#${activeId}`
       : null;
@@ -351,7 +340,7 @@ try {
   console.log(
     process.env.REVIEW_SCOPE === 'profiles'
       ? '\nProfile review passed: 41 profile routes, 149 local images, website filter, Arabic/English, responsive galleries, light/dark themes, visible brand logo, language links, and missing-project 404.'
-      : '\nBrowser review passed: motion, reduced motion, 35 preserved external links, 13 digital galleries, 28 logo projects, 41 project profiles, 149 local images, search, industry filters, Arabic, English, responsive layouts, profile language links, light/dark themes, missing-project 404, FAQ, navigation, and WhatsApp form.',
+      : '\nBrowser review passed: motion, reduced motion, 35 preserved external links, 13 digital galleries, 41 client logos, 41 project profiles, 149 local images, search, project filters, Arabic, English, responsive layouts, profile language links, light/dark themes, missing-project 404, FAQ, navigation, and WhatsApp form.',
   );
   console.log(`Screenshots: ${output}`);
   await writeFile(

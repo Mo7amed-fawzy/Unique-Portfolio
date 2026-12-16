@@ -11,7 +11,7 @@ const revealSelector = [
   '.about-visual',
   '.about-copy > *',
   '.service-card',
-  '.work-card',
+  '.client-logo-card',
   '.process-step',
   '.faq-grid > div:first-child',
   '.faq-list details',

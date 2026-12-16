@@ -80,7 +80,20 @@ try {
     await page.goto(`${appUrl}/${language}`, { waitUntil: 'networkidle' });
     await page.getByRole('button', { name: language === 'ar' ? 'إيقاف حركة الموقع' : 'Pause site animations', exact: true }).click();
     await openProject(language, '.client-project-preview', 'client-01', true);
-    await openProject(language, '.work-card-button', 'dnola', true);
+    await openProject(language, '.client-logo-link', 'dnola', true);
+    assert.equal(await page.locator('#clients .client-logo-link').count(), 41);
+    const clientProfiles = await page.locator('#clients .client-logo-link').evaluateAll((links) => links.map((link) => link.href));
+    assert.equal(new Set(clientProfiles).size, 41);
+    await page.locator('#clients img').evaluateAll(async (images) => {
+      for (const image of images) image.loading = 'eager';
+      await Promise.all(images.map((image) => image.decode()));
+    });
+    await page.locator('#clients').screenshot({ path: join(output, `clients-${language}-${width}-light.png`), animations: 'disabled' });
+    if (language === 'ar' && width === 1440) {
+      await page.getByRole('button', { name: 'الثيم الداكن', exact: true }).click();
+      await page.locator('#clients').screenshot({ path: join(output, 'clients-ar-1440-dark.png'), animations: 'disabled' });
+      await page.getByRole('button', { name: 'الثيم الداكن', exact: true }).click();
+    }
     await page.locator('#work .portfolio-more').click();
     assert.equal(await page.locator('#work .client-projects').count(), 1);
     assert.equal(await page.locator('#work .client-projects > .client-project').count(), 36);
@@ -107,7 +120,7 @@ try {
   assert.ok(await page.locator('.profile-heading h1').isVisible());
   assert.deepEqual(errors, [], 'No browser errors');
   await writeFile(join(output, 'result.json'), JSON.stringify({ status: 'passed', results, errors }, null, 2));
-  console.log('Navigation review passed: Arabic/English, desktop/mobile, page and shared cover animations, no smooth scroll on entry, browser back scroll restoration, one project grid, original covers for 23 projects, 35 preserved links, reduced motion, and unsupported-browser fallback.');
+  console.log('Navigation review passed: 41 unique client logos and profile links, all logos decode, Arabic/English, desktop/mobile, light/dark clients section, page and shared cover animations, no smooth scroll on entry, browser back scroll restoration, one project grid, original covers for 23 projects, 35 preserved links, reduced motion, and unsupported-browser fallback.');
 } catch (error) {
   await page?.screenshot({ path: join(output, 'failure.png') }).catch(() => {});
   await writeFile(join(output, 'result.json'), JSON.stringify({ status: 'failed', message: error.message, results, errors }, null, 2));

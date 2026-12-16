@@ -8,7 +8,7 @@ import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { Icon } from './components/Icon';
 import { Services } from './components/Services';
-import { Work } from './components/Work';
+import { Clients } from './components/Clients';
 import { ClientPortfolio } from './components/ClientPortfolio';
 import { MotionExperience } from './motion/MotionExperience';
 import { useReducedMotion } from './motion/useReducedMotion';
@@ -118,7 +118,7 @@ export function App({ language }: { language: Language }) {
         </section>
         <Services language={language} onSelect={setService} />
         <ClientPortfolio language={language} />
-        <Work language={language} />
+        <Clients language={language} />
         <section
           className="process-section section-space"
           id="process"

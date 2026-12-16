@@ -47,7 +47,7 @@ export function Header({
         if (section.getBoundingClientRect().top > offset) break;
         currentSection = section.id;
       }
-      setActiveSection(currentSection === 'brand-lab' ? 'work' : currentSection);
+      setActiveSection(currentSection === 'clients' ? 'work' : currentSection);
     }
 
     function update() {

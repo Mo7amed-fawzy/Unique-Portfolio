@@ -37,7 +37,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
   if (!project) notFound();
   const arabic = lang === 'ar';
   const back = arabic ? 'العودة للأعمال' : 'Back to projects';
-  const home = `/${lang}#${project.category === 'branding' ? 'brand-lab' : 'work'}`;
+  const home = `/${lang}#${project.category === 'branding' ? 'clients' : 'work'}`;
 
   return (
     <PageTransition>
