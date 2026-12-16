@@ -1,111 +1,62 @@
 import { useState } from 'react';
-import catalog from '../../content/projects.json';
-import { categoryLabels, copy } from '../content';
-import type { Language, Project, ServiceId } from '../types';
+import Link from 'next/link';
+import { copy } from '../content';
+import { brandProjects, sectorLabels } from '../portfolio';
+import type { BrandSector, Language } from '../types';
 import { Icon } from './Icon';
-import { ProjectDialog } from './ProjectDialog';
+import { PortfolioImage } from './PortfolioImage';
 
-const projects: Project[] = catalog.map((project) => ({
-  ...project,
-  category: project.category as ServiceId,
-}));
+const filters = ['all', 'commerce', 'healthcare', 'food', 'services'] as const;
 
 export function Work({ language }: { language: Language }) {
-  const [category, setCategory] = useState<ServiceId | 'all'>('all');
-  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const [sector, setSector] = useState<BrandSector | 'all'>('all');
+  const [expanded, setExpanded] = useState(false);
   const t = copy[language];
-  const visibleProjects = projects.filter(
-    (project) => category === 'all' || project.category === category,
-  );
-  const filters = ['all', 'branding', 'social', 'motion'] as const;
+  const matching = brandProjects.filter((project) => sector === 'all' || project.sector === sector);
+  const visible = expanded || sector !== 'all' ? matching : matching.slice(0, 8);
 
   return (
-    <section
-      className="work-section section-space"
-      id="brand-lab"
-      aria-labelledby="work-heading"
-    >
+    <section className="work-section section-space" id="brand-lab" aria-labelledby="work-heading">
       <div className="container">
         <div className="section-heading">
           <div>
             <p className="section-kicker">{t.workKicker}</p>
-            <h2 id="work-heading">
-              {t.workHeading}
-              <br />
-              <span>{t.workAccent}</span>
-            </h2>
+            <h2 id="work-heading">{t.workHeading}<br /><span>{t.workAccent}</span></h2>
           </div>
           <p className="section-description">{t.workBody}</p>
         </div>
-        <div
-          className="work-filters"
-          aria-label={language === 'ar' ? 'تصفية المشاريع' : 'Filter projects'}
-        >
+        <div className="work-filters" aria-label={language === 'ar' ? 'تصفية الشعارات حسب المجال' : 'Filter logos by industry'}>
           {filters.map((filter) => (
-            <button
-              key={filter}
-              onClick={() => setCategory(filter)}
-              className={category === filter ? 'active' : ''}
-              aria-pressed={category === filter}
-            >
-              {filter === 'all' ? t.all : categoryLabels[filter][language]}
-              {category === filter && <span className="filter-dot" />}
+            <button type="button" key={filter} onClick={() => setSector(filter)} className={sector === filter ? 'active' : ''} aria-pressed={sector === filter}>
+              {filter === 'all' ? t.all : sectorLabels[filter][language]}
+              {sector === filter && <span className="filter-dot" />}
             </button>
           ))}
         </div>
-        <div className="work-grid" aria-live="polite" key={category}>
-          {visibleProjects.map((project, index) => (
-            <article
-              key={project.id}
-              className={`work-card work-card-${project.id}`}
-            >
-              <button
-                className="work-card-button"
-                onClick={() => setSelectedProject(project)}
-                aria-label={`${t.viewProject}: ${project.title[language]}`}
-              >
-                <div className="work-image">
-                  <img
-                    src={project.image}
-                    alt={project.title[language]}
-                    width="900"
-                    height="640"
-                    loading="lazy"
-                  />
-                  <span className="work-image-type">
-                    {project.category === 'motion'
-                      ? 'ART DIRECTION / STILL CONCEPT'
-                      : 'UNIQUE BRAND EXPLORATION'}
-                  </span>
-                  <span className="work-open">
-                    <Icon />
-                  </span>
+        <p className="portfolio-results" aria-live="polite">{matching.length} {language === 'ar' ? 'علامة تجارية' : 'brands'}</p>
+        <div className="work-grid brand-grid" id="brand-projects">
+          {visible.map((project) => (
+            <article key={project.id} className="work-card brand-card">
+              <Link className="work-card-button" href={`/${language}/projects/${project.id}`} aria-label={`${t.viewProject}: ${project.title[language]}`}>
+                <div className={`work-image logo-visual asset-surface-${project.image.surface}`}>
+                  <PortfolioImage image={project.image} title={project.title[language]} language={language} sizes="(max-width: 760px) 45vw, 24vw" />
+                  <span className="brand-image-count">{project.gallery.length} {language === 'ar' ? 'صور' : 'images'}</span>
+                  <span className="work-open"><Icon /></span>
                 </div>
                 <div className="work-caption">
-                  <div>
-                    <span className="work-category">
-                      {categoryLabels[project.category][language]}
-                    </span>
-                    <h3>{project.title[language]}</h3>
-                  </div>
-                  <span className="work-number" dir="ltr">
-                    0{index + 1} / 2026
-                  </span>
+                  <div><span className="work-category">{sectorLabels[project.sector][language]}</span><h3>{project.title[language]}</h3></div>
                 </div>
-              </button>
+              </Link>
             </article>
           ))}
         </div>
-        <p className="work-note">
-          <span />
-          {t.workNote}
-        </p>
+        {sector === 'all' && matching.length > 8 && (
+          <button className="portfolio-more button" type="button" aria-expanded={expanded} aria-controls="brand-projects" onClick={() => setExpanded((value) => !value)}>
+            {language === 'ar' ? expanded ? 'عرض شعارات أقل' : 'اكتشف كل الشعارات' : expanded ? 'Show fewer logos' : 'Explore all logos'}
+            <span dir="ltr">{expanded ? '−' : `+${matching.length - 8}`}</span>
+          </button>
+        )}
       </div>
-      <ProjectDialog
-        project={selectedProject}
-        language={language}
-        onClose={() => setSelectedProject(null)}
-      />
     </section>
   );
 }

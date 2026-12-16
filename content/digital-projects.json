@@ -1,0 +1,1329 @@
+[
+  {
+    "id": "client-01",
+    "category": "store",
+    "title": {
+      "ar": "ميتا ديجيتال",
+      "en": "Meta Digital"
+    },
+    "description": {
+      "ar": "جولة بصرية في ميتا ديجيتال، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Meta Digital, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-01/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-01/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-01/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-01/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-01/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-01/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-01/6.webp",
+        "width": 900,
+        "height": 284,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-01/7.webp",
+        "width": 900,
+        "height": 284,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ],
+    "url": "https://metadigital369.com/"
+  },
+  {
+    "id": "client-03",
+    "category": "store",
+    "title": {
+      "ar": "هورايزون",
+      "en": "Horizon"
+    },
+    "description": {
+      "ar": "جولة بصرية في هورايزون، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Horizon, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-03/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-03/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-03/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-03/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-03/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-03/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-03/6.webp",
+        "width": 776,
+        "height": 900,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-03/7.webp",
+        "width": 776,
+        "height": 900,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ],
+    "url": "https://horizonmfj.com/?no_cache=1"
+  },
+  {
+    "id": "client-04",
+    "category": "store",
+    "title": {
+      "ar": "لمسة الحر",
+      "en": "Al Hur"
+    },
+    "description": {
+      "ar": "جولة بصرية في لمسة الحر، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Al Hur, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-04/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-04/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-04/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-04/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-04/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-04/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-04/6.webp",
+        "width": 900,
+        "height": 318,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-04/7.webp",
+        "width": 900,
+        "height": 318,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ],
+    "url": "https://alhur.sa/"
+  },
+  {
+    "id": "client-06",
+    "category": "store",
+    "title": {
+      "ar": "بيست ستور",
+      "en": "Best Store"
+    },
+    "description": {
+      "ar": "جولة بصرية في بيست ستور، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Best Store, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-06/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-06/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-06/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-06/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-06/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-06/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-06/6.webp",
+        "width": 748,
+        "height": 900,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      }
+    ],
+    "url": "https://salla.sa/bststore"
+  },
+  {
+    "id": "client-10",
+    "category": "store",
+    "title": {
+      "ar": "Hiabaa",
+      "en": "Hiabaa"
+    },
+    "description": {
+      "ar": "جولة بصرية في Hiabaa، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Hiabaa, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-10/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-10/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-10/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-10/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-10/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-10/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-10/6.webp",
+        "width": 900,
+        "height": 238,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-10/7.webp",
+        "width": 900,
+        "height": 238,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ],
+    "url": "https://hiabaa.com/"
+  },
+  {
+    "id": "client-09",
+    "category": "store",
+    "title": {
+      "ar": "مكسرات قصة",
+      "en": "Qissa Nuts"
+    },
+    "description": {
+      "ar": "جولة بصرية في مكسرات قصة، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Qissa Nuts, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-09/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-09/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-09/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-09/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-09/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-09/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-09/6.webp",
+        "width": 900,
+        "height": 606,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-09/7.webp",
+        "width": 900,
+        "height": 606,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ],
+    "url": "https://qissanuts.com/ar"
+  },
+  {
+    "id": "client-12",
+    "category": "store",
+    "title": {
+      "ar": "برمودا",
+      "en": "Burmuda"
+    },
+    "description": {
+      "ar": "جولة بصرية في برمودا، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Burmuda, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-12/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-12/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-12/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-12/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-12/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-12/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-12/6.webp",
+        "width": 900,
+        "height": 161,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-12/7.webp",
+        "width": 900,
+        "height": 161,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ],
+    "url": "https://burmuda1.com/"
+  },
+  {
+    "id": "client-18",
+    "category": "store",
+    "title": {
+      "ar": "SaudiUC",
+      "en": "SaudiUC"
+    },
+    "description": {
+      "ar": "جولة بصرية في SaudiUC، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of SaudiUC, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-18/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-18/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-18/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-18/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-18/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-18/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-18/6.webp",
+        "width": 900,
+        "height": 219,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-18/7.webp",
+        "width": 900,
+        "height": 219,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ],
+    "url": "https://saudiuc.com/"
+  },
+  {
+    "id": "client-22",
+    "category": "store",
+    "title": {
+      "ar": "Staalkr",
+      "en": "Staalkr"
+    },
+    "description": {
+      "ar": "جولة بصرية في Staalkr، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Staalkr, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-22/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-22/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-22/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-22/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-22/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-22/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-22/6.webp",
+        "width": 900,
+        "height": 586,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-22/7.webp",
+        "width": 900,
+        "height": 586,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ],
+    "url": "https://staalkr.com/"
+  },
+  {
+    "id": "client-23",
+    "category": "store",
+    "title": {
+      "ar": "Stotre5",
+      "en": "Stotre5"
+    },
+    "description": {
+      "ar": "جولة بصرية في Stotre5، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Stotre5, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-23/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-23/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-23/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-23/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-23/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-23/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-23/6.webp",
+        "width": 900,
+        "height": 268,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-23/7.webp",
+        "width": 900,
+        "height": 268,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ],
+    "url": "http://stotre5.com"
+  },
+  {
+    "id": "client-33",
+    "category": "store",
+    "title": {
+      "ar": "نانو دريس",
+      "en": "Nanoo Dress"
+    },
+    "description": {
+      "ar": "جولة بصرية في نانو دريس، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Nanoo Dress, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-33/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-33/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-33/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-33/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-33/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-33/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-33/6.webp",
+        "width": 900,
+        "height": 732,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-33/7.webp",
+        "width": 900,
+        "height": 732,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ],
+    "url": "https://nanoodress.com/"
+  },
+  {
+    "id": "client-05",
+    "category": "seo",
+    "title": {
+      "ar": "بريث الطبي — SEO",
+      "en": "Breath Medical — SEO"
+    },
+    "description": {
+      "ar": "جولة بصرية في بريث الطبي — SEO، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Breath Medical — SEO, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/client-05/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/client-05/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-05/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-05/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-05/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-05/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-05/6.webp",
+        "width": 900,
+        "height": 509,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/client-05/7.webp",
+        "width": 900,
+        "height": 509,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ],
+    "url": "https://nabdiapp.com/ar"
+  },
+  {
+    "id": "archaz",
+    "category": "website",
+    "title": {
+      "ar": "أركاز",
+      "en": "Archaz"
+    },
+    "description": {
+      "ar": "جولة بصرية في أركاز، من واجهة الكمبيوتر إلى تجربة الموبايل، مع صور العرض والشعار.",
+      "en": "A visual tour of Archaz, from desktop to mobile, with device presentations and logo artwork."
+    },
+    "image": {
+      "src": "/assets/portfolio/archaz/1.webp",
+      "width": 1800,
+      "height": 984,
+      "kind": "mockup",
+      "surface": "light",
+      "label": {
+        "ar": "الموقع على اللابتوب والموبايل",
+        "en": "Laptop & mobile presentation"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/archaz/1.webp",
+        "width": 1800,
+        "height": 984,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "الموقع على اللابتوب والموبايل",
+          "en": "Laptop & mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/archaz/2.webp",
+        "width": 1800,
+        "height": 1033,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض اللابتوب",
+          "en": "Laptop presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/archaz/3.webp",
+        "width": 1070,
+        "height": 2200,
+        "kind": "mockup",
+        "surface": "light",
+        "label": {
+          "ar": "عرض الموبايل",
+          "en": "Mobile presentation"
+        }
+      },
+      {
+        "src": "/assets/portfolio/archaz/4.webp",
+        "width": 1800,
+        "height": 1125,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الكمبيوتر",
+          "en": "Website — desktop screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/archaz/5.webp",
+        "width": 1015,
+        "height": 2200,
+        "kind": "screen",
+        "surface": "light",
+        "label": {
+          "ar": "واجهة الموقع — الموبايل",
+          "en": "Website — mobile screen"
+        }
+      },
+      {
+        "src": "/assets/portfolio/archaz/6.webp",
+        "width": 900,
+        "height": 153,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "شعار المشروع",
+          "en": "Project logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/archaz/7.webp",
+        "width": 900,
+        "height": 153,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  }
+]

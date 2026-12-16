@@ -1,101 +1,1379 @@
 [
   {
-    "id": "unique-identity",
+    "id": "dnola",
     "category": "branding",
-    "title": { "ar": "هوية تُشبهنا.", "en": "Unmistakably UNIQUE." },
-    "description": {
-      "ar": "من الشعار إلى أصغر تفصيلة مطبوعة. استكشاف لهوية يونيك البصرية، حيث يلتقي البنفسجي بالسماوي في لغة بصرية تعبّر عن الشغف والدقة وكسر المألوف.",
-      "en": "From the logo to the smallest printed detail. An exploration of the UNIQUE identity, where purple meets cyan in a visual language of passion, precision, and breaking the mould."
+    "sector": "healthcare",
+    "title": {
+      "ar": "دنولا",
+      "en": "Dnola"
     },
-    "image": "/assets/stationery.webp",
+    "description": {
+      "ar": "شعار دنولا ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Dnola logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/dnola/1.webp",
+      "width": 757,
+      "height": 721,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
     "gallery": [
-      "/assets/stationery.webp",
-      "/assets/cards.webp",
-      "/assets/notebook.webp",
-      "/assets/merch.webp"
-    ],
-    "deliverables": {
-      "ar": [
-        "الشعار واللغة البصرية",
-        "المطبوعات وبطاقات الأعمال",
-        "تطبيقات الهوية"
-      ],
-      "en": [
-        "Logo & visual language",
-        "Stationery & business cards",
-        "Brand applications"
-      ]
-    }
+      {
+        "src": "/assets/portfolio/dnola/1.webp",
+        "width": 757,
+        "height": 721,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dnola/2.webp",
+        "width": 900,
+        "height": 260,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الأفقي",
+          "en": "Horizontal logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dnola/3.webp",
+        "width": 757,
+        "height": 721,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "نسخة إضافية من الشعار",
+          "en": "Alternate logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dnola/4.webp",
+        "width": 757,
+        "height": 721,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
   },
   {
-    "id": "unique-social",
-    "category": "social",
-    "title": { "ar": "عالمنا. بطابع مختلف.", "en": "A world of our own." },
-    "description": {
-      "ar": "لغة بصرية تمتد عبر المنصات، بأفكار إبداعية وإيقاع لوني متناسق. نماذج من تصاميم السوشيال ميديا لهوية يونيك.",
-      "en": "A visual language across platforms, with creative ideas and a consistent colour rhythm. Social media explorations from the UNIQUE brand guidelines."
-    },
-    "image": "/assets/social-02.webp",
-    "gallery": [
-      "/assets/social-02.webp",
-      "/assets/social-01.webp",
-      "/assets/social-03.webp",
-      "/assets/social-05.webp"
-    ],
-    "deliverables": {
-      "ar": [
-        "اتجاه بصري للمحتوى",
-        "تصاميم سوشيال ميديا",
-        "تناسق الهوية عبر المنصات"
-      ],
-      "en": [
-        "Content art direction",
-        "Social media design",
-        "Cross-platform identity"
-      ]
-    }
-  },
-  {
-    "id": "unique-spaces",
+    "id": "hersh",
     "category": "branding",
-    "title": { "ar": "حضور يتجاوز الشاشة.", "en": "Beyond the screen." },
-    "description": {
-      "ar": "كيف تعيش الهوية في العالم الحقيقي؟ موكابات استكشافية تعرض حضور يونيك على المساحات والواجهات والإعلانات الخارجية.",
-      "en": "How does an identity live in the real world? Concept mockups exploring UNIQUE across spaces, storefronts, and outdoor advertising."
+    "sector": "commerce",
+    "title": {
+      "ar": "هيرش للعطور",
+      "en": "Hersh Perfumes"
     },
-    "image": "/assets/space.webp",
+    "description": {
+      "ar": "شعار هيرش للعطور ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Hersh Perfumes logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/hersh/1.webp",
+      "width": 252,
+      "height": 265,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
     "gallery": [
-      "/assets/space.webp",
-      "/assets/outdoor.webp",
-      "/assets/screen.webp",
-      "/assets/digital.webp"
-    ],
-    "deliverables": {
-      "ar": ["تصميم المساحات", "تطبيقات خارجية", "موكابات الهوية"],
-      "en": ["Spatial design", "Outdoor applications", "Identity mockups"]
-    }
+      {
+        "src": "/assets/portfolio/hersh/1.webp",
+        "width": 252,
+        "height": 265,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/hersh/2.webp",
+        "width": 252,
+        "height": 265,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
   },
   {
-    "id": "unique-motion-direction",
-    "category": "motion",
-    "title": { "ar": "الفكرة في بُعد آخر.", "en": "Another dimension." },
-    "description": {
-      "ar": "استكشاف بصري لاتجاه الموشن في عالم يونيك، من خلال نماذج ثابتة من دليل الهوية. نُظهر هنا الاتجاه الفني؛ هذه النماذج ليست فيديوهات نهائية.",
-      "en": "A visual exploration of the motion direction within the UNIQUE universe, using still concepts from the brand guidelines. These images present the art direction, rather than finished videos."
+    "id": "scoopy",
+    "category": "branding",
+    "sector": "food",
+    "title": {
+      "ar": "سكوبي",
+      "en": "Scoopy"
     },
-    "image": "/assets/social-04.webp",
-    "gallery": ["/assets/social-04.webp", "/assets/social-03.webp"],
-    "deliverables": {
-      "ar": [
-        "اتجاه فني للموشن",
-        "استكشاف الإضاءة والألوان",
-        "نماذج ثابتة من الهوية"
-      ],
-      "en": [
-        "Motion art direction",
-        "Light & colour explorations",
-        "Identity concept stills"
-      ]
-    }
+    "description": {
+      "ar": "شعار سكوبي ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Scoopy logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/scoopy/1.webp",
+      "width": 900,
+      "height": 758,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/scoopy/1.webp",
+        "width": 900,
+        "height": 758,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/scoopy/2.webp",
+        "width": 900,
+        "height": 764,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "throne",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "ثرون",
+      "en": "Throne"
+    },
+    "description": {
+      "ar": "شعار ثرون ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Throne logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/throne/1.webp",
+      "width": 900,
+      "height": 451,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/throne/1.webp",
+        "width": 900,
+        "height": 451,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/throne/2.webp",
+        "width": 900,
+        "height": 451,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dr-nader",
+    "category": "branding",
+    "sector": "healthcare",
+    "title": {
+      "ar": "د. نادر",
+      "en": "Dr. Nader"
+    },
+    "description": {
+      "ar": "شعار د. نادر ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Dr. Nader logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/dr-nader/1.webp",
+      "width": 570,
+      "height": 599,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/dr-nader/1.webp",
+        "width": 570,
+        "height": 599,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dr-nader/2.webp",
+        "width": 727,
+        "height": 279,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الأفقي — النسخة البيضاء",
+          "en": "Horizontal logo — white version"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dr-nader/3.webp",
+        "width": 727,
+        "height": 279,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الأفقي",
+          "en": "Horizontal logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dr-nader/4.webp",
+        "width": 570,
+        "height": 599,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ard-elmango",
+    "category": "branding",
+    "sector": "food",
+    "title": {
+      "ar": "أرض المانجو",
+      "en": "Ard El Mango"
+    },
+    "description": {
+      "ar": "شعار أرض المانجو ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Ard El Mango logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/ard-elmango/1.webp",
+      "width": 803,
+      "height": 900,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/ard-elmango/1.webp",
+        "width": 803,
+        "height": 900,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/ard-elmango/2.webp",
+        "width": 778,
+        "height": 900,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kamel-travel",
+    "category": "branding",
+    "sector": "services",
+    "title": {
+      "ar": "كامل ترافيل",
+      "en": "Kamel Travel"
+    },
+    "description": {
+      "ar": "شعار كامل ترافيل. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Kamel Travel logo. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/kamel-travel/1.webp",
+      "width": 888,
+      "height": 405,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/kamel-travel/1.webp",
+        "width": 888,
+        "height": 405,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wow",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "واو",
+      "en": "WOW"
+    },
+    "description": {
+      "ar": "شعار واو ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The WOW logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/wow/1.webp",
+      "width": 808,
+      "height": 900,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/wow/1.webp",
+        "width": 808,
+        "height": 900,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/wow/2.webp",
+        "width": 826,
+        "height": 782,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "نسخة إضافية من الشعار",
+          "en": "Alternate logo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "azm",
+    "category": "branding",
+    "sector": "services",
+    "title": {
+      "ar": "عزم",
+      "en": "AZM"
+    },
+    "description": {
+      "ar": "شعار عزم ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The AZM logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/azm/1.webp",
+      "width": 900,
+      "height": 229,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/azm/1.webp",
+        "width": 900,
+        "height": 229,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/azm/2.webp",
+        "width": 900,
+        "height": 226,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "claard",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "كلارد",
+      "en": "Claard"
+    },
+    "description": {
+      "ar": "شعار كلارد. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Claard logo. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/claard/1.webp",
+      "width": 765,
+      "height": 900,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/claard/1.webp",
+        "width": 765,
+        "height": 900,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "elmawlid",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "المولد",
+      "en": "El Mawlid"
+    },
+    "description": {
+      "ar": "شعار المولد ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The El Mawlid logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/elmawlid/1.webp",
+      "width": 540,
+      "height": 900,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/elmawlid/1.webp",
+        "width": 540,
+        "height": 900,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/elmawlid/2.webp",
+        "width": 540,
+        "height": 900,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mr-speed",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "مستر سبيد",
+      "en": "Mr. Speed"
+    },
+    "description": {
+      "ar": "شعار مستر سبيد. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Mr. Speed logo. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/mr-speed/1.webp",
+      "width": 900,
+      "height": 892,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/mr-speed/1.webp",
+        "width": 900,
+        "height": 892,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pc-tecno",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "بي سي تكنو",
+      "en": "PC Tecno"
+    },
+    "description": {
+      "ar": "شعار بي سي تكنو. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The PC Tecno logo. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/pc-tecno/1.webp",
+      "width": 542,
+      "height": 462,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/pc-tecno/1.webp",
+        "width": 542,
+        "height": 462,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "serial-store",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "سيريال ستور",
+      "en": "Serial Store"
+    },
+    "description": {
+      "ar": "شعار سيريال ستور ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Serial Store logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/serial-store/1.webp",
+      "width": 900,
+      "height": 549,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/serial-store/1.webp",
+        "width": 900,
+        "height": 549,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/serial-store/2.webp",
+        "width": 900,
+        "height": 603,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shaghaf",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "شغف",
+      "en": "Shaghaf"
+    },
+    "description": {
+      "ar": "شعار شغف. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Shaghaf logo. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/shaghaf/1.webp",
+      "width": 900,
+      "height": 585,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/shaghaf/1.webp",
+        "width": 900,
+        "height": 585,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sql",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "SQL",
+      "en": "SQL"
+    },
+    "description": {
+      "ar": "شعار SQL ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The SQL logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/sql/1.webp",
+      "width": 800,
+      "height": 802,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/sql/1.webp",
+        "width": 800,
+        "height": 802,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/sql/2.webp",
+        "width": 874,
+        "height": 900,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "trenda",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "تريندا",
+      "en": "Trenda"
+    },
+    "description": {
+      "ar": "شعار تريندا ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Trenda logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/trenda/1.webp",
+      "width": 900,
+      "height": 302,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/trenda/1.webp",
+        "width": 900,
+        "height": 302,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/trenda/2.webp",
+        "width": 900,
+        "height": 191,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "trendat",
+    "category": "branding",
+    "sector": "services",
+    "title": {
+      "ar": "ترندات",
+      "en": "Trendat"
+    },
+    "description": {
+      "ar": "شعار ترندات ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Trendat logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/trendat/1.webp",
+      "width": 730,
+      "height": 583,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/trendat/1.webp",
+        "width": 730,
+        "height": 583,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/trendat/2.webp",
+        "width": 900,
+        "height": 760,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "promist",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "بروميست",
+      "en": "Pro Mist"
+    },
+    "description": {
+      "ar": "شعار بروميست. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Pro Mist logo. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/promist/1.webp",
+      "width": 900,
+      "height": 620,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/promist/1.webp",
+        "width": 900,
+        "height": 620,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "numbers-expert",
+    "category": "branding",
+    "sector": "services",
+    "title": {
+      "ar": "خبير الأرقام",
+      "en": "Numbers Expert"
+    },
+    "description": {
+      "ar": "شعار خبير الأرقام ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Numbers Expert logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/numbers-expert/1.webp",
+      "width": 786,
+      "height": 478,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/numbers-expert/1.webp",
+        "width": 786,
+        "height": 478,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/numbers-expert/2.webp",
+        "width": 786,
+        "height": 478,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dr-ahmed-mahmoud",
+    "category": "branding",
+    "sector": "healthcare",
+    "title": {
+      "ar": "صيدلية د. أحمد محمود",
+      "en": "Dr. Ahmed Mahmoud Pharmacy"
+    },
+    "description": {
+      "ar": "شعار صيدلية د. أحمد محمود ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Dr. Ahmed Mahmoud Pharmacy logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/dr-ahmed-mahmoud/1.webp",
+      "width": 517,
+      "height": 457,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/dr-ahmed-mahmoud/1.webp",
+        "width": 517,
+        "height": 457,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dr-ahmed-mahmoud/2.webp",
+        "width": 517,
+        "height": 457,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dr-omar-khaled",
+    "category": "branding",
+    "sector": "healthcare",
+    "title": {
+      "ar": "صيدلية د. عمر خالد",
+      "en": "Dr. Omar Khaled Pharmacy"
+    },
+    "description": {
+      "ar": "شعار صيدلية د. عمر خالد ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Dr. Omar Khaled Pharmacy logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/dr-omar-khaled/1.webp",
+      "width": 675,
+      "height": 534,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/dr-omar-khaled/1.webp",
+        "width": 675,
+        "height": 534,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dr-omar-khaled/2.webp",
+        "width": 748,
+        "height": 201,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الأفقي — النسخة البيضاء",
+          "en": "Horizontal logo — white version"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dr-omar-khaled/3.webp",
+        "width": 748,
+        "height": 201,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الأفقي",
+          "en": "Horizontal logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dr-omar-khaled/4.webp",
+        "width": 675,
+        "height": 534,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cera",
+    "category": "branding",
+    "sector": "healthcare",
+    "title": {
+      "ar": "سيرا",
+      "en": "Cera"
+    },
+    "description": {
+      "ar": "شعار سيرا ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Cera logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/cera/1.webp",
+      "width": 628,
+      "height": 704,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/cera/1.webp",
+        "width": 628,
+        "height": 704,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/cera/2.webp",
+        "width": 711,
+        "height": 233,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الأفقي",
+          "en": "Horizontal logo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dr-mohamed-awish",
+    "category": "branding",
+    "sector": "healthcare",
+    "title": {
+      "ar": "د. محمد عويش",
+      "en": "Dr. Mohamed Awish"
+    },
+    "description": {
+      "ar": "شعار د. محمد عويش ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Dr. Mohamed Awish logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/dr-mohamed-awish/1.webp",
+      "width": 524,
+      "height": 460,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/dr-mohamed-awish/1.webp",
+        "width": 524,
+        "height": 460,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dr-mohamed-awish/2.webp",
+        "width": 727,
+        "height": 222,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الأفقي",
+          "en": "Horizontal logo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dr-mohamed-rashad",
+    "category": "branding",
+    "sector": "healthcare",
+    "title": {
+      "ar": "د. محمد رشاد",
+      "en": "Dr. Mohamed Rashad"
+    },
+    "description": {
+      "ar": "شعار د. محمد رشاد ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Dr. Mohamed Rashad logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/dr-mohamed-rashad/1.webp",
+      "width": 461,
+      "height": 336,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/dr-mohamed-rashad/1.webp",
+        "width": 461,
+        "height": 336,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dr-mohamed-rashad/2.webp",
+        "width": 691,
+        "height": 258,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الأفقي — النسخة البيضاء",
+          "en": "Horizontal logo — white version"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dr-mohamed-rashad/3.webp",
+        "width": 691,
+        "height": 258,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الأفقي",
+          "en": "Horizontal logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/dr-mohamed-rashad/4.webp",
+        "width": 461,
+        "height": 336,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "smile-house",
+    "category": "branding",
+    "sector": "healthcare",
+    "title": {
+      "ar": "سمايل هاوس — د. سيد سلامة",
+      "en": "Smile House — Dr. Sayed Salama"
+    },
+    "description": {
+      "ar": "شعار سمايل هاوس — د. سيد سلامة ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Smile House — Dr. Sayed Salama logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/smile-house/1.webp",
+      "width": 521,
+      "height": 559,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/smile-house/1.webp",
+        "width": 521,
+        "height": 559,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/smile-house/2.webp",
+        "width": 653,
+        "height": 270,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الأفقي — النسخة البيضاء",
+          "en": "Horizontal logo — white version"
+        }
+      },
+      {
+        "src": "/assets/portfolio/smile-house/3.webp",
+        "width": 653,
+        "height": 270,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الأفقي",
+          "en": "Horizontal logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/smile-house/4.webp",
+        "width": 521,
+        "height": 559,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eltaieb",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "متجر الطيب",
+      "en": "El Taieb"
+    },
+    "description": {
+      "ar": "شعار متجر الطيب ونسخه المختلفة. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The El Taieb logo and its variations. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/eltaieb/1.webp",
+      "width": 329,
+      "height": 900,
+      "kind": "logo",
+      "surface": "light",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/eltaieb/1.webp",
+        "width": 329,
+        "height": 900,
+        "kind": "logo",
+        "surface": "light",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      },
+      {
+        "src": "/assets/portfolio/eltaieb/2.webp",
+        "width": 333,
+        "height": 900,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار — النسخة البيضاء",
+          "en": "Logo — white version"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wenbel-store",
+    "category": "branding",
+    "sector": "commerce",
+    "title": {
+      "ar": "ونبل ستور",
+      "en": "Wenbel Store"
+    },
+    "description": {
+      "ar": "شعار ونبل ستور. استعرض تفاصيل التصميم في معرض المشروع.",
+      "en": "The Wenbel Store logo. Explore the artwork in the project gallery."
+    },
+    "image": {
+      "src": "/assets/portfolio/wenbel-store/1.webp",
+      "width": 900,
+      "height": 732,
+      "kind": "logo",
+      "surface": "dark",
+      "label": {
+        "ar": "الشعار الرئيسي",
+        "en": "Primary logo"
+      }
+    },
+    "gallery": [
+      {
+        "src": "/assets/portfolio/wenbel-store/1.webp",
+        "width": 900,
+        "height": 732,
+        "kind": "logo",
+        "surface": "dark",
+        "label": {
+          "ar": "الشعار الرئيسي",
+          "en": "Primary logo"
+        }
+      }
+    ]
   }
 ]
