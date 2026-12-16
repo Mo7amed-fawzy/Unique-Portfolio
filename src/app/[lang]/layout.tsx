@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { ThemeScript } from '../../components/ThemeScript';
 import '../../styles.css';
 import '../../motion/motion.css';
+import '../../motion/page-transitions.css';
 import '../../components/portfolio.css';
 
 interface LocaleLayoutProps {
@@ -47,6 +48,7 @@ export default async function LocaleLayout({
     <html
       lang={lang}
       dir={lang === 'ar' ? 'rtl' : 'ltr'}
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
       <head>

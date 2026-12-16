@@ -1,10 +1,8 @@
 import { useDeferredValue, useState } from 'react';
-import Link from 'next/link';
 import catalog from '../../content/client-projects.json';
 import { digitalProjects } from '../portfolio';
 import type { ClientProject, Language, Project } from '../types';
-import { Icon } from './Icon';
-import { PortfolioImage } from './PortfolioImage';
+import { ClientProjectCard } from './ClientProjectCard';
 
 const text = {
   ar: {
@@ -12,9 +10,8 @@ const text = {
     description: 'تجارب رقمية لكل منها شخصيتها. اكتشف بروفايل كل مشروع، وشاهد تفاصيله على الكمبيوتر والموبايل.',
     all: 'كل المشاريع', store: 'متاجر إلكترونية', website: 'مواقع', seo: 'SEO',
     search: 'ابحث عن مشروع', placeholder: 'اسم المشروع أو رابط الموقع…',
-    visit: 'زيارة الموقع', profile: 'بروفايل المشروع', more: 'اكتشف كل المشاريع', fewer: 'عرض مشاريع أقل',
+    more: 'اكتشف كل المشاريع', fewer: 'عرض مشاريع أقل',
     empty: 'لا توجد مشاريع مطابقة. جرّب اسمًا آخر أو اختر كل المشاريع.', count: 'مشروع',
-    archived: 'رابط سابق', directory: 'المزيد من أعمالنا على الويب', images: 'صور',
     note: 'صور العرض توثّق تصميم المشروع؛ قد يختلف شكل الموقع الحالي مع مرور الوقت.',
   },
   en: {
@@ -22,9 +19,8 @@ const text = {
     description: 'Digital experiences with their own character. Explore each project profile, from desktop details to mobile screens.',
     all: 'All projects', store: 'Online stores', website: 'Websites', seo: 'SEO',
     search: 'Search projects', placeholder: 'Project name or website…',
-    visit: 'Visit website', profile: 'Project profile', more: 'Explore all projects', fewer: 'Show fewer projects',
+    more: 'Explore all projects', fewer: 'Show fewer projects',
     empty: 'No matching projects. Try another name or choose all projects.', count: 'projects',
-    archived: 'Previous link', directory: 'More of our work on the web', images: 'images',
     note: 'Project images document the design; live websites may evolve over time.',
   },
 };
@@ -54,8 +50,6 @@ export function ClientPortfolio({ language }: { language: Language }) {
     `${entry.name.ar} ${entry.name.en} ${entry.url ?? ''}`.toLocaleLowerCase().includes(deferredQuery),
   );
   const visible = expanded || deferredQuery || kind !== 'all' ? matching : matching.slice(0, 6);
-  const featured = visible.filter((entry) => entry.project);
-  const directory = visible.filter((entry) => !entry.project);
 
   return (
     <section className="client-portfolio section-space" id="work" aria-labelledby="client-work-heading">
@@ -79,37 +73,8 @@ export function ClientPortfolio({ language }: { language: Language }) {
           </label>
         </div>
         <div className="portfolio-results" aria-live="polite"><span>{matching.length} {t.count}</span></div>
-        <div id="digital-projects">
-          <div className="client-projects">
-            {featured.map(({ id, name, url, kind: projectKind, project }) => project && (
-              <article className="client-project" key={id}>
-                <Link href={`/${language}/projects/${id}`} className="client-project-preview" aria-label={`${t.profile}: ${name[language]}`}>
-                  <div className="client-project-visual asset-surface-light">
-                    <PortfolioImage image={project.image} title={name[language]} language={language} sizes="(max-width: 480px) 90vw, (max-width: 760px) 45vw, 32vw" />
-                    <span className="brand-image-count">{project.gallery.length} {t.images}</span>
-                    <span className="project-launch"><Icon /></span>
-                  </div>
-                  <div className="client-project-caption"><div><span className="work-category">{t[projectKind]}</span><h3>{name[language]}</h3></div><span className="client-visit">{t.profile}<Icon /></span></div>
-                </Link>
-                {url && <a className="client-project-link external-project-link" href={url} target="_blank" rel="noopener noreferrer" aria-label={`${t.visit}: ${name[language]}`}>{t.visit}<Icon /></a>}
-              </article>
-            ))}
-          </div>
-          {directory.length > 0 && (
-            <div className="portfolio-directory">
-              <h3>{t.directory}</h3>
-              <div className="portfolio-directory-grid">
-                {directory.map((entry) => (
-                  <article className="client-project directory-project" key={entry.id}>
-                    <a href={entry.url} target="_blank" rel="noopener noreferrer" className="client-project-link" aria-label={`${t.visit}: ${entry.name[language]}`}>
-                      <div><span className="work-category">{t[entry.kind]}{entry.archived ? ` · ${t.archived}` : ''}</span><h4>{entry.name[language]}</h4><span className="directory-domain" dir="ltr">{entry.url ? new URL(entry.url).hostname : ''}</span></div>
-                      <Icon />
-                    </a>
-                  </article>
-                ))}
-              </div>
-            </div>
-          )}
+        <div className="client-projects" id="digital-projects">
+          {visible.map((entry, index) => <ClientProjectCard key={entry.id} entry={entry} project={entry.project} language={language} tone={index % 4} />)}
         </div>
         {matching.length === 0 && <p className="portfolio-empty" role="status">{t.empty}</p>}
         {!deferredQuery && kind === 'all' && matching.length > 6 && (

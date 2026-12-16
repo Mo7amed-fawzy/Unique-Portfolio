@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, ViewTransition } from 'react';
 import Link from 'next/link';
 import { copy } from '../content';
 import { brandProjects, sectorLabels } from '../portfolio';
@@ -37,12 +37,14 @@ export function Work({ language }: { language: Language }) {
         <div className="work-grid brand-grid" id="brand-projects">
           {visible.map((project) => (
             <article key={project.id} className="work-card brand-card">
-              <Link className="work-card-button" href={`/${language}/projects/${project.id}`} aria-label={`${t.viewProject}: ${project.title[language]}`}>
+              <Link className="work-card-button" href={`/${language}/projects/${project.id}`} transitionTypes={['project-open']} aria-label={`${t.viewProject}: ${project.title[language]}`}>
+                <ViewTransition name={`project-cover-${project.id}`} share="project-cover" default="none">
                 <div className={`work-image logo-visual asset-surface-${project.image.surface}`}>
                   <PortfolioImage image={project.image} title={project.title[language]} language={language} sizes="(max-width: 760px) 45vw, 24vw" />
                   <span className="brand-image-count">{project.gallery.length} {language === 'ar' ? 'صور' : 'images'}</span>
                   <span className="work-open"><Icon /></span>
                 </div>
+                </ViewTransition>
                 <div className="work-caption">
                   <div><span className="work-category">{sectorLabels[project.sector][language]}</span><h3>{project.title[language]}</h3></div>
                 </div>

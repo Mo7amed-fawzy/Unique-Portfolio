@@ -56,15 +56,21 @@
 .portfolio-more { display: flex; margin: 38px auto 0; background: var(--surface-hover); border: 1px solid var(--selected-border); color: var(--selected-text); min-height: 48px; font-size: 13px; }
 .portfolio-more > span { font-family: Arial, sans-serif; font-size: 13px; }
 .portfolio-empty { padding: 45px 20px; text-align: center; color: var(--muted); font-size: 14px; border: 1px dashed var(--line); border-radius: 10px; }
-.portfolio-directory { margin-top: 48px; }
-.portfolio-directory > h3 { font-size: 20px; margin-bottom: 22px; }
-.portfolio-directory-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.directory-project .client-project-link { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px; border: 1px solid var(--line); height: 100%; transition: background 180ms; }
-.directory-project .client-project-link:hover { background: var(--surface-hover); }
-.directory-project .client-project-link > div { min-width: 0; }
-.directory-project h4 { font-size: 16px; line-height: 1.6; margin-block: 5px; overflow-wrap: anywhere; }
-.directory-project .icon { width: 18px; height: 18px; flex-shrink: 0; color: var(--purple); }
-.directory-domain { color: var(--muted); font-family: Arial, sans-serif; font-size: 12px; display: block; overflow-wrap: anywhere; }
+.client-project-placeholder { display: flex; flex-direction: column; }
+.browser-bar { height: 28px; flex-shrink: 0; display: flex; align-items: center; gap: 4px; direction: ltr; padding-inline: 12px; background: var(--surface-subtle); border-bottom: 1px solid var(--line); }
+.browser-bar > span { width: 5px; height: 5px; border-radius: 50%; background: var(--muted); }
+.browser-bar small { font-family: Arial, sans-serif; color: var(--muted); font-size: 10px; margin-left: 10px; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
+.client-project-poster { flex: 1; min-height: 0; padding: 18px 22px; display: flex; flex-direction: column; justify-content: center; position: relative; overflow: hidden; background: radial-gradient(ellipse at 100% 100%, #7958d833, transparent 65%), #efebf8; color: #402b69; }
+.project-poster-index { font-family: Arial, sans-serif; font-size: 8px; letter-spacing: 1.5px; position: relative; z-index: 1; }
+.project-monogram { font-family: Arial, sans-serif; font-size: clamp(48px, 5.8vw, 84px); font-weight: 700; letter-spacing: -5px; line-height: 1.15; position: relative; z-index: 1; margin-block: 10px 4px; transition: transform 350ms var(--motion-ease); }
+.project-poster-name { font-size: 14px; font-weight: 700; position: relative; z-index: 1; }
+.poster-orbit { position: absolute; width: 230px; height: 150px; border-radius: 50%; border: 1px solid currentColor; opacity: 0.13; top: 35px; inset-inline-end: -40px; transform: rotate(-35deg); }
+.poster-orbit::after { content: ''; position: absolute; inset: 0; border: 1px solid currentColor; border-radius: 50%; transform: rotate(65deg); }
+.client-project-poster > .icon { position: absolute; width: 30px; height: 30px; inset-inline-end: 27px; top: 50px; opacity: 0.65; }
+.client-project-tone-1 .client-project-poster { background: radial-gradient(ellipse at 0 0, #365acb, transparent 75%), #15142e; color: #e7e0ff; }
+.client-project-tone-2 .client-project-poster { background: radial-gradient(ellipse at 100% 0, #b1d9ff, transparent 75%), #e5effc; color: #284980; }
+.client-project-tone-3 .client-project-poster { background: radial-gradient(ellipse at 100% 100%, #a276ff, transparent 75%), #844dff; color: #fff; }
+.client-project-link:hover .project-monogram { transform: translateY(-4px) rotate(-3deg); }
 .work-section { background: var(--surface-subtle); border-top: 1px solid var(--line); }
 .brand-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 22px; }
 .brand-grid .work-card { margin-top: 0; min-width: 0; }
@@ -123,7 +129,6 @@ html[dir='ltr'] .profile-back > .icon { transform: rotate(-45deg); }
   .client-project-caption h3 { font-size: 18px; }
   .portfolio-search { width: 240px; }
   .brand-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .portfolio-directory-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .profile-image { padding: 24px; }
   .profile-figure:first-child .profile-image { min-height: 350px; padding: 44px; }
 }
@@ -150,7 +155,8 @@ html[dir='ltr'] .profile-back > .icon { transform: rotate(-45deg); }
   .profile-footer { margin-top: 50px; padding-block: 36px 50px; }
 }
 @media (max-width: 480px) {
-  .client-projects, .portfolio-directory-grid { grid-template-columns: 1fr; }
+  .client-projects { grid-template-columns: 1fr; }
+  .project-monogram { font-size: 72px; }
   .client-project-visual { aspect-ratio: 1.5; }
   .client-project-visual > img { padding: 34px 18px; }
   .client-project-caption { flex-direction: row; align-items: end; gap: 10px; }
@@ -178,5 +184,5 @@ html[dir='ltr'] .profile-back > .icon { transform: rotate(-45deg); }
   .profile-figure figcaption { font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .client-project-visual > img, .project-launch, .profile-image-open, .directory-project .client-project-link { transition: none; }
+  .client-project-visual > img, .project-launch, .profile-image-open, .project-monogram { transition: none; }
 }

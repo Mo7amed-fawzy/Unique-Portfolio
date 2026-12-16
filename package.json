@@ -10,7 +10,8 @@
     "build": "npm run typecheck && next build",
     "start": "next start --hostname 0.0.0.0 --port 3100",
     "start:web": "next start --hostname 0.0.0.0 --port 3100",
-    "review": "node scripts/review.mjs"
+    "review": "node scripts/review.mjs",
+    "review:navigation": "node scripts/review-navigation.mjs"
   },
   "dependencies": {
     "next": "16.5.1",
