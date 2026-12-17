@@ -2,6 +2,7 @@ import { copy } from '../content';
 import { useScrollStory } from '../motion/useScrollStory';
 import type { Language } from '../types';
 import { Icon } from './Icon';
+import { AtomEmblem } from './AtomEmblem';
 
 const scenes = {
   ar: [
@@ -35,11 +36,7 @@ export function AboutJourney({ language }: { language: Language }) {
           {scenes[language].map((scene, index) => (
             <article className={`journey-panel journey-panel-${index}`} key={scene.word} data-story-panel inert={enabled && active !== index} aria-hidden={enabled && active !== index ? true : undefined}>
               <span className="journey-ghost" dir="ltr" aria-hidden="true">{scene.word}</span>
-              <div className="journey-emblem" aria-hidden="true">
-                <span className="emblem-ring" /><span className="emblem-ring emblem-ring-two" />
-                <img src="/assets/symbol.webp" alt="" width="244" height="203" />
-                <span className="emblem-caption" dir="ltr">0{index + 1} / {scene.word}</span>
-              </div>
+              <AtomEmblem caption={`0${index + 1} / ${scene.word}`} />
               <div className="journey-copy">
                 <p className="section-kicker">{index === 0 ? t.aboutKicker : `0${index + 1} / ${t.aboutWords[index]}`}</p>
                 <h3>{scene.title}<br /><span>{scene.accent}</span></h3>

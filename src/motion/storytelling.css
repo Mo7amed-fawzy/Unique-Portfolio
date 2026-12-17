@@ -66,21 +66,124 @@
   min-height: 400px;
   perspective: 700px;
 }
-.journey-emblem > img {
-  width: clamp(140px, 18vw, 250px);
-  height: auto;
-  filter: drop-shadow(0 20px 50px #b2ddff55);
-  transform: rotateY(calc(var(--panel-distance, 0) * 45deg)) rotateZ(calc(var(--panel-distance, 0) * -20deg));
-}
-.emblem-ring {
-  position: absolute;
-  width: 78%;
+.atom {
+  --atom-tilt: 65deg;
+  position: relative;
+  width: min(92%, 400px);
   aspect-ratio: 1;
-  border: 1px solid #c8d8ff66;
-  border-radius: 50%;
-  transform: rotateX(58deg) rotateZ(-35deg);
+  transform-style: preserve-3d;
+  perspective: 900px;
 }
-.emblem-ring-two { transform: rotateY(58deg) rotateZ(35deg); }
+.atom-nucleus {
+  position: absolute;
+  inset: 20%;
+  display: grid;
+  place-items: center;
+  transform: translateZ(8px);
+}
+.atom-aura {
+  position: absolute;
+  inset: -20%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #a3ddff40, #79a7ff12 45%, transparent 70%);
+}
+.atom-core {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid #c3eaff20;
+  background: radial-gradient(circle at 35% 25%, #d6f1ff14, #3454a510 65%, transparent);
+  box-shadow: inset 0 0 35px #b4e7ff0d, 0 0 55px #82cfff15;
+}
+.atom-core > img {
+  width: 77%;
+  height: auto;
+  filter: drop-shadow(0 0 20px #b2ddff55);
+}
+.atom-plane {
+  --orbit-angle: 0deg;
+  --orbit-duration: 10s;
+  --orbit-delay: -2s;
+  --electron-color: #a5ecff;
+  position: absolute;
+  inset: 3%;
+  transform-style: preserve-3d;
+  transform: rotateZ(var(--orbit-angle)) rotateX(var(--atom-tilt));
+}
+.atom-plane-2 {
+  --orbit-angle: 60deg;
+  --orbit-duration: 13s;
+  --orbit-delay: -6s;
+  --electron-color: #d9b9ff;
+}
+.atom-plane-3 {
+  --orbit-angle: -60deg;
+  --orbit-duration: 16s;
+  --orbit-delay: -11s;
+  --electron-color: #fff1bf;
+}
+.atom-track,
+.atom-electron-path {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  transform-style: preserve-3d;
+}
+.atom-track { border: 1px solid #c8e4ff50; }
+.atom-electron-path::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px solid transparent;
+  border-top-color: var(--electron-color);
+  border-radius: 50%;
+  opacity: .35;
+  mask-image: linear-gradient(90deg, transparent 15%, #000 52%, transparent 75%);
+}
+.atom-electron {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff, var(--electron-color) 55%, #a3c6ff);
+  box-shadow: 0 0 10px var(--electron-color), 0 0 24px var(--electron-color);
+  transform: rotateX(calc(-1 * var(--atom-tilt))) rotateZ(calc(-1 * var(--orbit-angle)));
+}
+.presentation-site[data-motion-ready='true'] .atom-electron-path {
+  animation: atom-orbit var(--orbit-duration) var(--orbit-delay) linear infinite;
+}
+.presentation-site[data-motion-ready='true'] .atom-electron {
+  animation: atom-electron-face var(--orbit-duration) var(--orbit-delay) linear infinite;
+}
+.presentation-site[data-motion-ready='true'] .atom-nucleus {
+  animation: atom-nucleus-breathe 7s ease-in-out infinite;
+}
+.presentation-site[data-motion-ready='true'] .atom-aura {
+  animation: atom-aura-breathe 7s ease-in-out infinite;
+}
+.journey-panel[aria-hidden='true'] .atom * { animation-play-state: paused !important; }
+@keyframes atom-orbit {
+  from { transform: rotateZ(0deg); }
+  to { transform: rotateZ(360deg); }
+}
+@keyframes atom-electron-face {
+  from { transform: rotateZ(0deg) rotateX(calc(-1 * var(--atom-tilt))) rotateZ(calc(-1 * var(--orbit-angle))); }
+  to { transform: rotateZ(-360deg) rotateX(calc(-1 * var(--atom-tilt))) rotateZ(calc(-1 * var(--orbit-angle))); }
+}
+@keyframes atom-nucleus-breathe {
+  0%, 100% { transform: translate3d(0, 2px, 8px) scale(.985); }
+  50% { transform: translate3d(0, -3px, 8px) scale(1.015); }
+}
+@keyframes atom-aura-breathe {
+  0%, 100% { opacity: .55; scale: .95; }
+  50% { opacity: .9; scale: 1.08; }
+}
 .emblem-caption {
   position: absolute;
   bottom: 10px;
@@ -248,8 +351,8 @@ html[dir='ltr'] .presentation-site .process-number::before { transform-origin: l
 @media (max-width: 760px) {
   .journey-panel { grid-template-columns: 1fr; gap: 16px; padding-block: 70px; min-height: 680px; }
   .journey-emblem { min-height: 190px; }
-  .journey-emblem > img { width: 130px; }
-  .emblem-ring { width: 180px; }
+  .atom { width: 220px; }
+  .atom-electron { width: 7px; height: 7px; }
   .emblem-caption { bottom: -5px; font-size: 8px; }
   .journey-copy h3 { font-size: 30px; }
   .journey-copy > p:not(.section-kicker) { font-size: 13px; margin-top: 16px; }
@@ -287,8 +390,7 @@ html[dir='ltr'] .presentation-site .process-number::before { transform-origin: l
 @media (prefers-reduced-motion: reduce) {
   .journey-grid,
   .journey-halo,
-  .journey-orbit,
-  .journey-emblem > img { transform: none; }
+  .journey-orbit { transform: none; }
   .presentation-site .hero-character { scale: 1; }
 }
 .presentation-site .particle-wordmark {
@@ -312,18 +414,5 @@ html[dir='ltr'] .presentation-site .process-number::before { transform-origin: l
 .particle-wordmark[data-particles-ready='true'] > .particle-fallback { opacity: 0; }
 .about-journey[data-scroll-story='true'],
 .presentation-site .services-section[data-scroll-story='true'] { scroll-margin-top: -95px; }
-.journey-panel-1 .journey-emblem::before {
-  content: '';
-  position: absolute;
-  width: 75%;
-  height: 65%;
-  border: 1px solid #e2edff70;
-  border-radius: 24px;
-  background: linear-gradient(145deg, #c4dfff25, #5c49c840);
-  box-shadow: 20px 30px 70px #10165940;
-  transform: rotate(-12deg);
-}
-.journey-panel-1 .journey-emblem > img { transform: rotate(-12deg) scale(.8); }
-.journey-panel-1 .emblem-ring { border-style: dashed; }
-.journey-panel-2 .emblem-ring { border-radius: 25%; transform: rotateZ(45deg); }
-.journey-panel-2 .emblem-ring-two { border-radius: 25%; transform: rotateZ(-15deg) scale(1.12); }
+.journey-panel-1 .atom { --atom-tilt: 60deg; }
+.journey-panel-2 .atom { --atom-tilt: 70deg; }

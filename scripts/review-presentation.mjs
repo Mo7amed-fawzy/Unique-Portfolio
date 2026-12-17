@@ -82,6 +82,16 @@ try {
   }
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto(`${url}/ar#about`, { waitUntil: 'networkidle' });
+  for (const index of [0, 1, 2]) {
+    await page.locator('#about .story-stops button').nth(index).click();
+    await page.waitForFunction((index) => parseFloat(document.querySelector('#about').style.getPropertyValue('--story-progress')) === index / 2, index);
+    const atom = page.locator('#about .journey-panel').nth(index).locator('.atom');
+    assert.equal(await atom.locator('.atom-plane').count(), 3, 'Each story scene has three electron orbits');
+    const electron = atom.locator('.atom-electron-path').first();
+    const before = await electron.evaluate((element) => getComputedStyle(element).transform);
+    await page.waitForFunction(({ index, before }) => getComputedStyle(document.querySelectorAll('#about .journey-panel')[index].querySelector('.atom-electron-path')).transform !== before, { index, before });
+    await page.screenshot({ path: join(output, `atom-scene-${index + 1}-desktop.png`) });
+  }
   await page.evaluate(() => {
     const section = document.querySelector('#about');
     const viewport = section.querySelector('.story-viewport');
