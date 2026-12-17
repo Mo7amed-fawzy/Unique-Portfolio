@@ -96,7 +96,29 @@ try {
   for (const [language, width, height] of [['ar', 1440, 1000], ['en', 1440, 1000], ['ar', 375, 812]]) {
     await page.setViewportSize({ width, height });
     await page.goto(`${appUrl}/${language}`, { waitUntil: 'networkidle' });
+    const ink = page.locator('.header .brand-symbol-ink-main');
+    await page.waitForFunction(() => getComputedStyle(document.querySelector('.header .brand-symbol-ink-main')).animationName === 'brand-symbol-draw-main');
+    const logoOffsets = [];
+    for (const time of [0, 3200, 7400]) {
+      logoOffsets.push(await ink.evaluate((element, time) => {
+        const animation = element.getAnimations()[0];
+        animation.pause();
+        animation.currentTime = time;
+        return getComputedStyle(element).strokeDashoffset;
+      }, time));
+    }
+    assert.equal(new Set(logoOffsets).size, 3, 'The brand mark draws, holds, and erases');
+    await page.locator('.header .brand-symbol-ink').evaluateAll((elements) => {
+      for (const element of elements) {
+        const animation = element.getAnimations()[0];
+        animation.pause();
+        animation.currentTime = 3200;
+      }
+    });
+    await page.locator('.header .brand').screenshot({ path: join(output, `brand-drawn-${language}-${width}.png`) });
     await page.getByRole('button', { name: language === 'ar' ? 'إيقاف حركة الموقع' : 'Pause site animations', exact: true }).click();
+    assert.equal(await ink.evaluate((element) => getComputedStyle(element).animationName), 'none');
+    assert.equal(await ink.evaluate((element) => getComputedStyle(element).strokeDashoffset), '0px');
     await openProject(language, '.client-project-preview', 'client-01', true);
     await openProject(language, '.client-logo-link', 'dnola', true);
     assert.equal(await page.locator('#clients .client-logo-link').count(), 41);
@@ -128,6 +150,7 @@ try {
   }
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto(`${appUrl}/ar`, { waitUntil: 'networkidle' });
+  assert.equal(await page.locator('.header .brand-symbol-ink-main').evaluate((element) => getComputedStyle(element).animationName), 'none');
   await openProject('ar', '.client-project-preview', 'client-01', false);
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.addInitScript(() => { document.startViewTransition = undefined; });

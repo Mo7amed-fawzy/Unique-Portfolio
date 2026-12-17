@@ -54,6 +54,28 @@
 .motion-site[data-motion-ready='true'] .camera-rig {
   animation: handheld-camera 13s ease-in-out infinite;
 }
+.brand-symbol-ink {
+  stroke-dashoffset: 0;
+}
+.motion-site[data-motion-ready='true'] .brand-symbol-ink-main {
+  animation: brand-symbol-draw-main 8s ease-in-out infinite;
+}
+.motion-site[data-motion-ready='true'] .brand-symbol-ink-tail {
+  animation: brand-symbol-draw-tail 8s ease-in-out infinite;
+}
+.header[data-hidden='true'] .brand-symbol-ink {
+  animation-play-state: paused;
+}
+@keyframes brand-symbol-draw-main {
+  0%, 3% { stroke-dashoffset: 1; }
+  29%, 63% { stroke-dashoffset: 0; }
+  86%, 100% { stroke-dashoffset: -1; }
+}
+@keyframes brand-symbol-draw-tail {
+  0%, 18% { stroke-dashoffset: 1; }
+  36%, 68% { stroke-dashoffset: 0; }
+  91%, 100% { stroke-dashoffset: -1; }
+}
 .motion-site[data-motion-ready='true'] .hero-character {
   animation: camera-lens 18s ease-in-out infinite;
 }
