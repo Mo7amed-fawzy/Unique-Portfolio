@@ -10,16 +10,12 @@ interface HeaderProps {
   language: Language;
   onLanguageChange: () => void;
   motionPaused: boolean;
-  reducedMotion: boolean;
-  onMotionChange: () => void;
 }
 
 export function Header({
   language,
   onLanguageChange,
   motionPaused,
-  reducedMotion,
-  onMotionChange,
 }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
@@ -119,33 +115,6 @@ export function Header({
         />
         <div className="header-actions">
           <ThemeToggle language={language} />
-          <button
-            className="motion-toggle"
-            type="button"
-            onClick={onMotionChange}
-            disabled={reducedMotion}
-            aria-pressed={motionPaused}
-            aria-label={
-              reducedMotion
-                ? language === 'ar'
-                  ? 'تقليل الحركة مفعّل من إعدادات الجهاز'
-                  : 'Reduced motion enabled in device settings'
-                : motionPaused
-                  ? language === 'ar'
-                    ? 'تشغيل حركة الموقع'
-                    : 'Play site animations'
-                  : language === 'ar'
-                    ? 'إيقاف حركة الموقع'
-                    : 'Pause site animations'
-            }
-            title={
-              language === 'ar'
-                ? 'التحكم في حركة الموقع'
-                : 'Site motion control'
-            }
-          >
-            <Icon name={motionPaused ? 'play' : 'pause'} />
-          </button>
           <button
             className="language-switch"
             onClick={onLanguageChange}

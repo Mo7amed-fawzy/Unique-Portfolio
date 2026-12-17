@@ -6,6 +6,7 @@ import { Brand } from './components/Brand';
 import { Contact } from './components/Contact';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
+import { PresentationNavigation } from './components/PresentationNavigation';
 import { Icon } from './components/Icon';
 import { Services } from './components/Services';
 import { Clients } from './components/Clients';
@@ -18,24 +19,22 @@ import type { ContactServiceId, Language } from './types';
 export function App({ language }: { language: Language }) {
   const router = useRouter();
   const [service, setService] = useState<ContactServiceId>('branding');
-  const [motionPaused, setMotionPaused] = useState(false);
   const reducedMotion = useReducedMotion();
   const t = copy[language];
 
   return (
-    <MotionExperience paused={motionPaused || reducedMotion}>
+    <MotionExperience paused={reducedMotion}>
       <a className="skip-link" href="#main">
         {t.skip}
       </a>
       <Header
         language={language}
-        motionPaused={motionPaused || reducedMotion}
-        reducedMotion={reducedMotion}
-        onMotionChange={() => setMotionPaused((value) => !value)}
+        motionPaused={reducedMotion}
         onLanguageChange={() =>
           router.push(language === 'ar' ? '/en' : '/ar', { scroll: false })
         }
       />
+      <PresentationNavigation language={language} paused={reducedMotion} />
       <main id="main">
         <Hero language={language} />
         <div

@@ -7,6 +7,7 @@ import '../../motion/motion.css';
 import '../../motion/page-transitions.css';
 import '../../components/portfolio.css';
 import '../../components/clients.css';
+import '../../motion/presentation.css';
 
 interface LocaleLayoutProps {
   children: ReactNode;

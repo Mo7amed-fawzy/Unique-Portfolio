@@ -112,7 +112,7 @@ export function MotionExperience({ children, paused }: MotionExperienceProps) {
   }, [paused]);
 
   useEffect(() => {
-    const artwork = rootRef.current?.querySelector<HTMLElement>('.hero-art');
+    const artwork = rootRef.current?.querySelector<HTMLElement>('.hero');
     if (
       paused ||
       !artwork ||
@@ -162,10 +162,11 @@ export function MotionExperience({ children, paused }: MotionExperienceProps) {
 
   return (
     <div
-      className="motion-site"
+      className="motion-site presentation-site"
       ref={rootRef}
       data-motion={paused ? 'paused' : 'running'}
     >
+      <div className="presentation-backdrop" aria-hidden="true"><div className="presentation-glow" /></div>
       {children}
     </div>
   );
