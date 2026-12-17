@@ -204,8 +204,6 @@ html[dir='ltr'] .presentation-site .hero-description {
   letter-spacing: -0.065em;
   padding-right: 0.065em;
   color: transparent;
-  background: linear-gradient(180deg, #e2faff, #d9f6ffb3 50%, #d9f6ff0d);
-  background-clip: text;
   transform: scaleY(1.55);
   transform-origin: center top;
   opacity: 0.7;
