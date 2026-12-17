@@ -1,6 +1,7 @@
 import { categoryLabels, copy, services } from '../content';
 import type { Language, ServiceId } from '../types';
 import { Icon } from './Icon';
+import { useScrollStory } from '../motion/useScrollStory';
 
 function ServiceArt({ id }: { id: ServiceId }) {
   if (id === 'branding')
@@ -74,13 +75,16 @@ export function Services({
   onSelect: (id: ServiceId) => void;
 }) {
   const t = copy[language];
+  const { sectionRef, viewportRef, enabled, active, navigate } = useScrollStory(services.length);
   return (
     <section
       className="services-section section-space"
       id="services"
       aria-labelledby="services-heading"
+      ref={sectionRef}
+      data-scroll-story={enabled}
     >
-      <div className="container">
+      <div className="container service-viewport" ref={viewportRef}>
         <div className="section-heading">
           <div>
             <p className="section-kicker">{t.serviceKicker}</p>
@@ -94,7 +98,7 @@ export function Services({
         </div>
         <div className="services-grid">
           {services.map((service, index) => (
-            <article className="service-card" key={service.id}>
+            <article className="service-card" key={service.id} data-story-panel style={{ zIndex: services.length - index }} inert={enabled && active !== index} aria-hidden={enabled && active !== index ? true : undefined}>
               <div className="service-art-scene" data-motion-scene>
                 <ServiceArt id={service.id} />
               </div>
@@ -122,6 +126,12 @@ export function Services({
             </article>
           ))}
         </div>
+        {enabled && <div className="service-story-controls">
+          <div className="story-stops" role="group" aria-label={language === 'ar' ? 'مشاهد الخدمات' : 'Service scenes'}>
+            {services.map((service, index) => <button type="button" key={service.id} aria-pressed={active === index} onClick={() => navigate(index)}><span>0{index + 1}</span><span>{categoryLabels[service.id][language]}</span></button>)}
+          </div>
+          <a className="text-link" href="#work">{t.explore}<Icon name="down" /></a>
+        </div>}
       </div>
     </section>
   );

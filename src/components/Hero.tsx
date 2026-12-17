@@ -7,11 +7,11 @@ export function Hero({ language }: { language: Language }) {
 
   return (
     <section className="hero" id="home" aria-labelledby="hero-heading" data-motion-scene>
-      <div className="hero-word" dir="ltr" aria-hidden="true"><span>UNIQUE</span></div>
+      <div className="hero-word" dir="ltr" aria-hidden="true"><span>{Array.from('UNIQUE').map((letter, index) => <i className="hero-letter" key={index} style={{ animationDelay: `${180 + index * 90}ms` }}>{letter}</i>)}</span></div>
       <div className="hero-art" aria-hidden="true">
-        <div className="camera-rig">
+        <div className="hero-depth"><div className="camera-rig">
           <img className="hero-character" src="/assets/hero-character.webp" alt="" width="1199" height="1312" fetchPriority="high" />
-        </div>
+        </div></div>
       </div>
       <div className="hero-scene-label" dir="ltr" aria-hidden="true">
         <span>UNIQUE® CREATIVE UNIVERSE</span>

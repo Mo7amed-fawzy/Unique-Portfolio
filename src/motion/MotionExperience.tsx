@@ -7,7 +7,9 @@ interface MotionExperienceProps {
 }
 
 const revealSelector = [
-  '.section-heading',
+  '.section-kicker',
+  '.section-heading h2',
+  '.section-description',
   '.about-visual',
   '.about-copy > *',
   '.service-card',
@@ -48,21 +50,24 @@ export function MotionExperience({ children, paused }: MotionExperienceProps) {
           if (!entry.isIntersecting || !(entry.target instanceof HTMLElement))
             continue;
           const element = entry.target;
-          reveals.unobserve(element);
+          if (element.closest('[data-scroll-story="true"]')) continue;
           element.dataset.revealed = 'true';
           if (document.hidden) continue;
           const siblings = element.parentElement
             ? Array.from(element.parentElement.children)
             : [];
           const index = Math.max(0, siblings.indexOf(element));
+          const isHeading = element.matches('h2');
+          const isCard = element.matches('.client-project, .client-logo-card, .service-card, .process-step');
           const animation = element.animate(
-            [
-              { opacity: 0, translate: '0 26px' },
-              { opacity: 1, translate: '0 0' },
-            ],
+            isHeading
+              ? [{ opacity: 0, translate: '0 55px', clipPath: 'inset(0 0 100% 0)' }, { opacity: 1, translate: '0 0', clipPath: 'inset(0 0 -8% 0)' }]
+              : isCard
+                ? [{ opacity: 0, translate: `0 ${60 + index % 3 * 20}px`, scale: '0.9', rotate: `${index % 2 ? 3 : -3}deg` }, { opacity: 1, translate: '0 0', scale: '1', rotate: '0deg' }]
+                : [{ opacity: 0, translate: '0 36px' }, { opacity: 1, translate: '0 0' }],
             {
-              duration: 650,
-              delay: Math.min(index, 3) * 45,
+              duration: isHeading ? 950 : isCard ? 900 : 650,
+              delay: Math.min(index % 6, 4) * 85,
               easing: 'cubic-bezier(.16,1,.3,1)',
               fill: 'both',
             },

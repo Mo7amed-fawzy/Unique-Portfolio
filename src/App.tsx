@@ -6,6 +6,8 @@ import { Brand } from './components/Brand';
 import { Contact } from './components/Contact';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
+import { AboutJourney } from './components/AboutJourney';
+import { ParticleWordmark } from './components/ParticleWordmark';
 import { PresentationNavigation } from './components/PresentationNavigation';
 import { Icon } from './components/Icon';
 import { Services } from './components/Services';
@@ -62,59 +64,7 @@ export function App({ language }: { language: Language }) {
             </div>
           </div>
         </div>
-        <section
-          className="about-section section-space"
-          id="about"
-          aria-labelledby="about-heading"
-        >
-          <div className="container about-grid">
-            <div className="about-visual" data-motion-scene>
-              <div className="about-visual-top">
-                <span dir="ltr">THE UNIQUE MINDSET</span>
-                <Icon name="star" />
-              </div>
-              <div className="about-symbol">
-                <img
-                  src="/assets/symbol.webp"
-                  alt=""
-                  width="244"
-                  height="203"
-                />
-                <div className="about-orbit" />
-              </div>
-              <div className="about-visual-bottom">
-                <span dir="ltr">
-                  A LITTLE DIFFERENT.
-                  <br />A LOT MORE YOU.
-                </span>
-                <span className="about-small-logo">®</span>
-              </div>
-            </div>
-            <div className="about-copy">
-              <p className="section-kicker">{t.aboutKicker}</p>
-              <h2 id="about-heading">
-                {t.intro}
-                <br />
-                <span>{t.introAccent}</span>
-              </h2>
-              <p>{t.introBody}</p>
-              <div className="about-values">
-                {t.aboutWords.map((word, index) => (
-                  <span key={word}>
-                    <span className="value-number" dir="ltr">
-                      0{index + 1}
-                    </span>
-                    {word}
-                  </span>
-                ))}
-              </div>
-              <a className="text-link dark-link" href="#services">
-                {t.about}
-                <Icon />
-              </a>
-            </div>
-          </div>
-        </section>
+        <AboutJourney language={language} />
         <Services language={language} onSelect={setService} />
         <ClientPortfolio language={language} />
         <Clients language={language} />
@@ -195,9 +145,7 @@ export function App({ language }: { language: Language }) {
               <Icon name="down" />
             </a>
           </div>
-          <div className="footer-word" dir="ltr" aria-hidden="true">
-            UNIQUE<span>®</span>
-          </div>
+          <ParticleWordmark />
           <div className="footer-bottom">
             <span>
               © {new Date().getFullYear()} UNIQUE. {t.rights}

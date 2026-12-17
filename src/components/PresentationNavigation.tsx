@@ -26,6 +26,7 @@ export function PresentationNavigation({ language, paused }: PresentationNavigat
     const root = navRef.current?.closest<HTMLElement>('.motion-site');
     const main = document.getElementById('main');
     const sections = chapters.map(({ id }) => document.getElementById(id));
+    const steps = Array.from(main?.querySelectorAll<HTMLElement>('.process-step') ?? []);
     let frame = 0;
 
     function update() {
@@ -40,6 +41,12 @@ export function PresentationNavigation({ language, paused }: PresentationNavigat
       const distance = document.documentElement.scrollHeight - window.innerHeight;
       root?.style.setProperty('--journey-progress', String(distance > 0 ? window.scrollY / distance : 0));
       root?.style.setProperty('--hero-travel', paused ? '0px' : `${Math.min(window.scrollY * 0.16, window.innerHeight * 0.16)}px`);
+      root?.style.setProperty('--hero-exit', paused ? '0' : String(Math.min(1, window.scrollY / Math.max(1, sections[0]?.offsetHeight ?? window.innerHeight))));
+      const process = document.getElementById('process')?.getBoundingClientRect();
+      if (process) {
+        const progress = (window.innerHeight * .85 - process.top) / Math.max(1, process.height * .7);
+        steps.forEach((step, index) => step.style.setProperty('--step-progress', paused ? '1' : String(Math.max(0, Math.min(1, progress * steps.length - index)))));
+      }
     }
 
     function scheduleUpdate() {
@@ -58,6 +65,8 @@ export function PresentationNavigation({ language, paused }: PresentationNavigat
       cancelAnimationFrame(frame);
       root?.style.removeProperty('--journey-progress');
       root?.style.removeProperty('--hero-travel');
+      root?.style.removeProperty('--hero-exit');
+      steps.forEach((step) => step.style.removeProperty('--step-progress'));
     };
   }, [paused]);
 
