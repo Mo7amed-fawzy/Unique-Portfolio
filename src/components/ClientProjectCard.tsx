@@ -1,9 +1,9 @@
 import { ViewTransition } from 'react';
-import Link from 'next/link';
 import { projectCategoryLabels } from '../portfolio';
 import type { ClientProject, Language, Project } from '../types';
 import { Icon } from './Icon';
 import { PortfolioImage } from './PortfolioImage';
+import { ProjectLink } from '../motion/ProjectLink';
 
 interface ClientProjectCardProps {
   entry: ClientProject;
@@ -33,16 +33,16 @@ export function ClientProjectCard({ entry, project, language, tone }: ClientProj
     <article className={`client-project client-project-tone-${tone}`}>
       {project ? (
         <>
-          <Link href={`/${language}/projects/${entry.id}`} transitionTypes={['project-open']} className="client-project-preview" aria-label={`${profile}: ${entry.name[language]}`}>
-            <ViewTransition name={`project-cover-${entry.id}`} share="project-cover" default="none">
-              <div className="client-project-visual asset-surface-light">
+          <ProjectLink href={`/${language}/projects/${entry.id}`} className="client-project-preview" aria-label={`${profile}: ${entry.name[language]}`}>
+            <ViewTransition name={`project-entry-${entry.id}-cover`} share={{ 'project-open': 'project-card-dive', default: 'none' }} default="none">
+              <div className="client-project-visual asset-surface-light" data-project-visual data-project-entry-name={`project-entry-${entry.id}-cover`}>
                 <PortfolioImage image={project.image} title={entry.name[language]} language={language} sizes="(max-width: 480px) 90vw, (max-width: 760px) 45vw, 32vw" />
                 <span className="brand-image-count">{project.gallery.length} {arabic ? 'صور' : 'images'}</span>
                 <span className="project-launch"><Icon /></span>
               </div>
             </ViewTransition>
             {caption}
-          </Link>
+          </ProjectLink>
           {entry.url && <a className="client-project-link external-project-link" href={entry.url} target="_blank" rel="noopener noreferrer" aria-label={`${visit}: ${entry.name[language]}`}>{visit}<Icon /></a>}
         </>
       ) : (

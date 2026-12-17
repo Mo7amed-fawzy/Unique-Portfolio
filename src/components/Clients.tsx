@@ -1,8 +1,8 @@
 import { ViewTransition } from 'react';
-import Link from 'next/link';
 import { brandProjects, digitalProjects } from '../portfolio';
 import type { Language } from '../types';
 import { PortfolioImage } from './PortfolioImage';
+import { ProjectLink } from '../motion/ProjectLink';
 
 const clients = [...brandProjects, ...digitalProjects].flatMap((project) => {
   const logo = project.gallery.find((image) => image.kind === 'logo');
@@ -48,14 +48,14 @@ export function Clients({ language }: { language: Language }) {
         <ul className="client-logo-list">
           {clients.map(({ project, logo }) => (
             <li className="client-logo-card" key={project.id}>
-              <Link className="client-logo-link" href={`/${language}/projects/${project.id}`} transitionTypes={['project-open']} aria-label={`${t.profile} ${project.title[language]}`}>
-                <ViewTransition name={project.category === 'branding' ? `project-cover-${project.id}` : undefined} share="project-cover" default="none">
-                  <div className={`client-logo-visual asset-surface-${darkLogoClients.has(project.id) ? 'dark' : logo.surface}`}>
+              <ProjectLink className="client-logo-link" href={`/${language}/projects/${project.id}`} aria-label={`${t.profile} ${project.title[language]}`}>
+                <ViewTransition name={`project-entry-${project.id}-logo`} share={{ 'project-open': 'project-card-dive', default: 'none' }} default="none">
+                  <div className={`client-logo-visual asset-surface-${darkLogoClients.has(project.id) ? 'dark' : logo.surface}`} data-project-visual data-project-entry-name={`project-entry-${project.id}-logo`}>
                     <PortfolioImage image={logo} title={project.title[language]} language={language} sizes="(max-width: 480px) 40vw, (max-width: 760px) 28vw, (max-width: 1100px) 21vw, 14vw" />
                   </div>
                 </ViewTransition>
                 <span className="client-logo-name">{project.title[language]}</span>
-              </Link>
+              </ProjectLink>
             </li>
           ))}
         </ul>

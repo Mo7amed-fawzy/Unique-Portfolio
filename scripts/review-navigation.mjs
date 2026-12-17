@@ -26,6 +26,7 @@ async function recordNavigation() {
       window.navigationFrames.push({
         y: window.scrollY,
         profile: Boolean(document.querySelector('.project-profile')),
+        transitionWidth: parseFloat(getComputedStyle(document.documentElement, '::view-transition').width),
         animations: document.getAnimations().map((animation) => ({ name: animation.animationName, pseudo: animation.effect?.pseudoElement, duration: animation.effect?.getTiming().duration })),
       });
       if (performance.now() < deadline) requestAnimationFrame(sample);
@@ -43,6 +44,21 @@ async function openProject(language, selector, expectedId, animate) {
   await recordNavigation();
   await link.click();
   await page.waitForURL(`**/${language}/projects/${expectedId}`);
+  if (animate && language === 'ar' && selector === '.client-project-preview') {
+    await page.waitForFunction(() => document.getAnimations().some((animation) => animation.animationName === 'project-card-expand'));
+    await page.evaluate(() => {
+      for (const animation of document.getAnimations()) {
+        if (!['project-card-expand', 'project-card-reveal', 'project-page-enter', 'project-scene-dive'].includes(animation.animationName)) continue;
+        animation.pause();
+        animation.currentTime = 280;
+      }
+    });
+    await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    await page.screenshot({ path: join(output, `card-dive-${language}-${await page.evaluate(() => innerWidth)}.png`) });
+    await page.evaluate(() => {
+      for (const animation of document.getAnimations()) if (['project-card-expand', 'project-card-reveal', 'project-page-enter', 'project-scene-dive'].includes(animation.animationName)) animation.play();
+    });
+  }
   await page.waitForFunction(() => document.querySelector('.profile-heading h1')?.getBoundingClientRect().top < window.innerHeight);
   await page.waitForFunction(() => window.navigationFrames.some((frame) => frame.profile));
   await page.waitForFunction(() => document.getAnimations().every((animation) => animation.playState !== 'running'));
@@ -53,7 +69,9 @@ async function openProject(language, selector, expectedId, animate) {
   const animations = frames.flatMap((frame) => frame.animations);
   if (animate) {
     assert.ok(animations.some((animation) => animation.name === 'project-page-enter'), 'The page entry animation runs');
-    assert.ok(animations.some((animation) => animation.pseudo?.includes(`project-cover-${expectedId}`)), 'The project cover participates in the transition');
+    assert.ok(animations.some((animation) => animation.name === 'project-card-expand'), 'The selected card expands to fill the viewport');
+    assert.ok(animations.some((animation) => animation.pseudo?.includes(`project-entry-${expectedId}`)), 'The selected card participates in the transition');
+    assert.ok(frames.filter((frame) => frame.animations.some((animation) => animation.name === 'project-card-expand')).every((frame) => frame.transitionWidth >= page.viewportSize().width), 'The transition keeps a visible viewport-sized surface');
   } else {
     assert.ok(animations.every((animation) => animation.duration === 0 || !animation.pseudo), 'Reduced motion disables view transition movement');
   }
@@ -123,7 +141,8 @@ try {
   console.log('Navigation review passed: 41 unique client logos and profile links, all logos decode, Arabic/English, desktop/mobile, light/dark clients section, page and shared cover animations, no smooth scroll on entry, browser back scroll restoration, one project grid, original covers for 23 projects, 35 preserved links, reduced motion, and unsupported-browser fallback.');
 } catch (error) {
   await page?.screenshot({ path: join(output, 'failure.png') }).catch(() => {});
-  await writeFile(join(output, 'result.json'), JSON.stringify({ status: 'failed', message: error.message, results, errors }, null, 2));
+  const animationsSeen = await page?.evaluate(() => [...new Set((window.navigationFrames ?? []).flatMap((frame) => frame.animations.map((animation) => `${animation.name} ${animation.pseudo}`)))]).catch(() => []);
+  await writeFile(join(output, 'result.json'), JSON.stringify({ status: 'failed', message: error.message, results, errors, animationsSeen }, null, 2));
   throw error;
 } finally {
   await browser?.close();

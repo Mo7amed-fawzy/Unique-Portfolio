@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { ViewTransition } from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { allProjects, projectCategoryLabels } from '../../../../portfolio';
@@ -8,6 +7,7 @@ import { Icon } from '../../../../components/Icon';
 import { PortfolioImage } from '../../../../components/PortfolioImage';
 import { ThemeToggle } from '../../../../components/ThemeToggle';
 import { PageTransition } from '../../../../motion/PageTransition';
+import { ProjectEntry } from '../../../../motion/ProjectEntry';
 
 interface ProjectPageProps {
   params: Promise<{ lang: string; id: string }>;
@@ -42,6 +42,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
   return (
     <PageTransition>
     <div className="project-page">
+      <ProjectEntry href={`/${lang}/projects/${id}`} />
       <a className="skip-link" href="#project-main">{arabic ? 'انتقل إلى المحتوى' : 'Skip to content'}</a>
       <header className="profile-header">
         <div className="container">
@@ -69,12 +70,10 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             <div className="profile-gallery">
               {project.gallery.map((image, index) => (
                 <figure key={image.src} className={`profile-figure profile-figure-${image.kind} ${image.height > image.width * 1.3 ? 'profile-figure-portrait' : ''}`}>
-                  <ViewTransition name={index === 0 ? `project-cover-${project.id}` : undefined} share="project-cover" default="none">
                   <a className={`profile-image asset-surface-${image.surface}`} href={image.src} target="_blank" rel="noopener noreferrer" aria-label={`${arabic ? 'افتح الصورة بالحجم الكامل' : 'Open full-size image'}: ${image.label[lang]}`}>
                     <PortfolioImage image={image} title={project.title[lang]} language={lang} sizes={index === 0 ? '(max-width: 760px) 92vw, 1100px' : '(max-width: 760px) 92vw, 550px'} eager={index === 0} />
                     <span className="profile-image-open"><Icon /></span>
                   </a>
-                  </ViewTransition>
                   <figcaption><span>{image.label[lang]}</span><span dir="ltr">{String(index + 1).padStart(2, '0')}</span></figcaption>
                 </figure>
               ))}
